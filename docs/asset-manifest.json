@@ -1,0 +1,2941 @@
+{
+  "snapshot_date": "2026-12-01",
+  "scope": "Development asset inventory; excludes .import sidecars and generated .godot cache. Asset files are not in this repository.",
+  "files": [
+    {
+      "path": "assets/anims/m_gestic_talk_excited_01.fbx",
+      "bytes": 4669728,
+      "sha256": "ce7638f6a36e6f49d81f7eeedae3b820eafa35025f6429cc92803155c76926d8"
+    },
+    {
+      "path": "assets/anims/m_gestic_talk_neutral_01.fbx",
+      "bytes": 5977648,
+      "sha256": "4c2b9ff481a9538dafbbe7f6aa6ffd6b948b5d34bb16a1e2052e943bbbbd3cd8"
+    },
+    {
+      "path": "assets/anims/m_gestic_talk_neutral_02.fbx",
+      "bytes": 7247408,
+      "sha256": "873aa94a71685fe97df66df916dc5f90af1fece3a8cc5f398cccc4402a4afd90"
+    },
+    {
+      "path": "assets/anims/m_gestic_talk_neutral_03.fbx",
+      "bytes": 10236976,
+      "sha256": "e85f8ac01fd5464ba6a0c8971e5f665b234dc392f997dc29a9768385c4d5c2a4"
+    },
+    {
+      "path": "assets/anims/m_gestic_talk_relaxed_01.fbx",
+      "bytes": 5511856,
+      "sha256": "560c369eeec15c56534cdd8a87bdebd76f365a783c43b473e879a1707721be07"
+    },
+    {
+      "path": "assets/anims/m_gestic_talk_sad_01.fbx",
+      "bytes": 5501744,
+      "sha256": "e461f978af4841e77a67cd5bd030743cc0c87786fb85a9bf27b256083aee27bc"
+    },
+    {
+      "path": "assets/anims/m_gestic_talk_self_assured_01.fbx",
+      "bytes": 9275872,
+      "sha256": "70293cf51bc9180834404a7ed766dcf02213268ed4d913415a56ff17a2bbc72b"
+    },
+    {
+      "path": "assets/anims/m_idle_dust_01.fbx",
+      "bytes": 1833824,
+      "sha256": "6533fb581f73cc3ba56d81872ead654e5fbcb03a1466a042fe5749cf9642b85c"
+    },
+    {
+      "path": "assets/anims/m_idle_look_around_01.fbx",
+      "bytes": 1651456,
+      "sha256": "018b19ad26695c5ebbd4131e0506da69dc76f4001a8100a9e38fcdb9a202b7a4"
+    },
+    {
+      "path": "assets/anims/m_idle_nervous_01.fbx",
+      "bytes": 5227600,
+      "sha256": "ae95b29b6039990dfe1fad3a612e4c87888f9bb14e89f197281acc771648d13a"
+    },
+    {
+      "path": "assets/anims/m_idle_nervous_02.fbx",
+      "bytes": 8150768,
+      "sha256": "61feb83233a90ccb45f7b4d2f21e2cc2fbd888141109dba1d62202e739bdccc2"
+    },
+    {
+      "path": "assets/anims/m_idle_neutral_02.fbx",
+      "bytes": 2938656,
+      "sha256": "d6d13b12e1f8d677dfaffef342a5ffeacf5ee3b38036de83425ab68316cd4e5e"
+    },
+    {
+      "path": "assets/anims/m_idle_scratch_head_01.fbx",
+      "bytes": 1727040,
+      "sha256": "9e21aa6c05df867e31aeef85540db78ef188c730cf6e87e6d70483dbad391244"
+    },
+    {
+      "path": "assets/anims/m_idle_waiting_01.fbx",
+      "bytes": 7450000,
+      "sha256": "a287fdd909c26e66841e8982336a754d7765153e302793a7b744e45deeacf751"
+    },
+    {
+      "path": "assets/anims/m_idle_yawn_01.fbx",
+      "bytes": 2089808,
+      "sha256": "498f7f2397f0ca9384341be725d2f4397b5334acb749eff4da6e2624bc92aa0d"
+    },
+    {
+      "path": "assets/anims/m_run_slow_01.fbx",
+      "bytes": 877200,
+      "sha256": "56af7ac64b05653d40f64205b58b2bf915646ee70dd6e2a68bc4536d71f07c1c"
+    },
+    {
+      "path": "assets/anims/m_turn_left_90.fbx",
+      "bytes": 1299184,
+      "sha256": "da138838ea930b29c9996c6633e588b5352fe1f4d74f5cfa5c7acb22798dc97f"
+    },
+    {
+      "path": "assets/anims/m_turn_right_90.fbx",
+      "bytes": 1254448,
+      "sha256": "721ac18eb4cc5278b479734e185423fe05a4bf6b2ae95514e02d049b4ce70b3a"
+    },
+    {
+      "path": "assets/anims/m_walk_fast_01.fbx",
+      "bytes": 957776,
+      "sha256": "a8b7962c7dd016b1e9781a6c0983efbac62ad069feb2884d2b2e5686ffe90053"
+    },
+    {
+      "path": "assets/anims/m_walk_start.fbx",
+      "bytes": 931792,
+      "sha256": "05243edcc6712bbd526ac2d7022e6a8bd49debaadf012f96d4b81795fb169817"
+    },
+    {
+      "path": "assets/anims/m_walk_stop.fbx",
+      "bytes": 1209760,
+      "sha256": "808f112c37c0db60fd1855fb2785749557ecdb9107e8028cd3f28b11aa9c62b1"
+    },
+    {
+      "path": "assets/chars/a_breathe.fbx",
+      "bytes": 1397280,
+      "sha256": "281735704260d96e882d13e3c77d0ede00ed5d2e40805cd305000b3e5cbb1090"
+    },
+    {
+      "path": "assets/chars/a_idle.fbx",
+      "bytes": 2418544,
+      "sha256": "818cc185af21390575f7fbfdeb3012ba2ce5969fbcb220ea725a2617b339a6e2"
+    },
+    {
+      "path": "assets/chars/a_sad.fbx",
+      "bytes": 5498288,
+      "sha256": "ecafecc91a275441b9baca1c2129efb636e0b3ab8489da94ebcdbed57347f76d"
+    },
+    {
+      "path": "assets/chars/a_sit.fbx",
+      "bytes": 5868640,
+      "sha256": "c5aeab85a7daa50770f70644b1651ff7811594500a702e8b454e7386566e1df2"
+    },
+    {
+      "path": "assets/chars/a_talk.fbx",
+      "bytes": 5511856,
+      "sha256": "560c369eeec15c56534cdd8a87bdebd76f365a783c43b473e879a1707721be07"
+    },
+    {
+      "path": "assets/chars/a_walk.fbx",
+      "bytes": 1066224,
+      "sha256": "8c5e5ed18be9e1062a26d230677d2801a679c70fd67f8aa8de14ff37f6d20577"
+    },
+    {
+      "path": "assets/chars/condemned.fbx",
+      "bytes": 1981328,
+      "sha256": "0f8dea5317896e16a4490ca76f7273cdaf513cc50eb855d228826ed874a15186"
+    },
+    {
+      "path": "assets/chars/condemned_body.jpg",
+      "bytes": 946776,
+      "sha256": "a7cf40811091390068403508fb25d56ab589c31c53bdd9a30bda83199f8606db"
+    },
+    {
+      "path": "assets/chars/condemned_body_fit.jpg",
+      "bytes": 836980,
+      "sha256": "c3de4ef98fa2651479b234388f026207846555ef56bd9c7016d2e7941b785439"
+    },
+    {
+      "path": "assets/chars/condemned_body_fit.res",
+      "bytes": 274391,
+      "sha256": "f632130f8cf9486fed3801b3300e66da180998d0e1614ed6118f0e456af13c9d"
+    },
+    {
+      "path": "assets/chars/condemned_body_fit.untucked.res",
+      "bytes": 272785,
+      "sha256": "6699f5b4df993623d5643207cc6288d864082e4c45dc7ba76a1a0e59756c309b"
+    },
+    {
+      "path": "assets/chars/condemned_body_fit_n.jpg",
+      "bytes": 263165,
+      "sha256": "d8eb0e38ba3157fb42415364c9145b47b487d549a87ccfaf8f779b04f1dab0dc"
+    },
+    {
+      "path": "assets/chars/condemned_body_n.jpg",
+      "bytes": 292241,
+      "sha256": "56a99c22c2d68ffa8908a449e094d8e1234420462d8ba4307f77fcbff83f5be7"
+    },
+    {
+      "path": "assets/chars/condemned_body_smooth.res",
+      "bytes": 279456,
+      "sha256": "fa962c167bbacb5a7315a1265ffe324c05d5c94ebc5b0006cdd21ff1e27ad3d6"
+    },
+    {
+      "path": "assets/chars/condemned_hair.png",
+      "bytes": 4502320,
+      "sha256": "04027255d6791c3707b2ed9b9fc655419227fc56fb222622aa925ee5f2abc462"
+    },
+    {
+      "path": "assets/chars/condemned_head.jpg",
+      "bytes": 541333,
+      "sha256": "c2329b2342c67ce8343bddad9f41a8718024d188e9afb0f773671b4c0e373bdc"
+    },
+    {
+      "path": "assets/chars/condemned_head_n.jpg",
+      "bytes": 629285,
+      "sha256": "59c7ecfb3007cf3f45bd7a321d81205f14f48ce6e431267e713c2894110eaec3"
+    },
+    {
+      "path": "assets/chars/officer.fbx",
+      "bytes": 1959344,
+      "sha256": "3a47655e249915426b638b0e3030b2cda0396bd0598b370cf5907af8dac6dc4f"
+    },
+    {
+      "path": "assets/chars/officer_body.jpg",
+      "bytes": 252286,
+      "sha256": "10518fed16fad33a58cf9fb06662ee420e27295b777c251e485f0ae39d72caf0"
+    },
+    {
+      "path": "assets/chars/officer_body_fit.res",
+      "bytes": 319004,
+      "sha256": "6eabe90a0394cc2f61876e1b38aa81499d775d63245314480cb45a4c67c378a6"
+    },
+    {
+      "path": "assets/chars/officer_body_n.jpg",
+      "bytes": 598294,
+      "sha256": "4f3b2d1d6c14c3b01ae363be7eb137121cecaae74946864e39dbbebb58dde7a4"
+    },
+    {
+      "path": "assets/chars/officer_body_smooth.res",
+      "bytes": 349952,
+      "sha256": "f9bfbc60735e26b579f6a331f512237de60e67c5bab25efff58e43d8ba7adddc"
+    },
+    {
+      "path": "assets/chars/officer_head.jpg",
+      "bytes": 454715,
+      "sha256": "af85e1f21ee39048d53a23d14c2ee600591831b00e0ca8069870ddee3254afc9"
+    },
+    {
+      "path": "assets/chars/officer_head_n.jpg",
+      "bytes": 498657,
+      "sha256": "14e2da049a2d93ce452839fdb8d61bafc036e17ff5945d758d761f7a00ed41c7"
+    },
+    {
+      "path": "assets/chars/officer_shirt.jpg",
+      "bytes": 455628,
+      "sha256": "0bc17b762f1fbcc5694e21feeee8244e6eccb98f73b685e1230e03b425f8cfb7"
+    },
+    {
+      "path": "assets/chars/officer_under.jpg",
+      "bytes": 251939,
+      "sha256": "c215441ad845cab5504c14e736dab5b584966860511fb0094964c03faf8e4893"
+    },
+    {
+      "path": "assets/chars/soldier.fbx",
+      "bytes": 1958736,
+      "sha256": "fb99df1bb7982f6b49bfbb269cbf8656188d7ef3f3edfb58e4ca96f9e6259dd9"
+    },
+    {
+      "path": "assets/chars/soldier_body.jpg",
+      "bytes": 907766,
+      "sha256": "3f560852e08cd720549efc4e553c1c5527980f913ca7742b1c5487057d7e0a67"
+    },
+    {
+      "path": "assets/chars/soldier_body_fit.res",
+      "bytes": 345545,
+      "sha256": "0aee369a823bc9e7dbfbd19cd4a24281e0cca9db2dab1f9e590673d1c9824ad1"
+    },
+    {
+      "path": "assets/chars/soldier_body_fit.untucked.res",
+      "bytes": 345497,
+      "sha256": "12821c83bf4143dc578f2a33b4db360ad2674f313b0f09ae06b7838625b2365d"
+    },
+    {
+      "path": "assets/chars/soldier_body_n.jpg",
+      "bytes": 1006401,
+      "sha256": "8eedc265151df67fce59abb8288d7990ee42c3882c40b9f8bfb46746aa01dbc5"
+    },
+    {
+      "path": "assets/chars/soldier_body_smooth.res",
+      "bytes": 388247,
+      "sha256": "35af6ef30193af5186365e6ce4d0096feb1719531a10022ed4fc97aa8b101a87"
+    },
+    {
+      "path": "assets/chars/soldier_head.jpg",
+      "bytes": 877724,
+      "sha256": "9483065df213a44066ae5034fd492d8e9da2a9b029b237195aa2211d1c84e648"
+    },
+    {
+      "path": "assets/chars/soldier_head_n.jpg",
+      "bytes": 1214696,
+      "sha256": "9a15f3c913b081c3baeedd5cf8b52eafcd6fa4534c5fd72e6037d45c04bb85a8"
+    },
+    {
+      "path": "assets/chars/w1.fbx",
+      "bytes": 542464,
+      "sha256": "1c10ca643745aaa7db38e1ba85bd3f0c18f76a70df430b319d4438990561d3bb"
+    },
+    {
+      "path": "assets/chars/w1_body.jpg",
+      "bytes": 392087,
+      "sha256": "cd9bffe2159895067907e6bd6d1fd6a9fc6583705a8071c79f943c1e408f8404"
+    },
+    {
+      "path": "assets/chars/w1_body_n.jpg",
+      "bytes": 686615,
+      "sha256": "dd3882bf40608e53a37660ac40fe194aff6e3311eb04b6fab7ebfc5d249df12e"
+    },
+    {
+      "path": "assets/chars/w1_body_smooth.res",
+      "bytes": 335013,
+      "sha256": "5e08ab5e4ac7a00d8d4ad586b1a693e211917927527d7ca970b5354c753c09f2"
+    },
+    {
+      "path": "assets/chars/w1_head.jpg",
+      "bytes": 653779,
+      "sha256": "3f50b83c65049c22bcdcf8ac2d4f47c055a239393824d9b62d0782fe039d6c33"
+    },
+    {
+      "path": "assets/chars/w1_head_n.jpg",
+      "bytes": 738506,
+      "sha256": "dffa3b0c29fc22c512e78cabe366a118f2dd7f9c2f91fb401d078b165c7bf4a6"
+    },
+    {
+      "path": "assets/chars/w2.fbx",
+      "bytes": 517152,
+      "sha256": "d49650b7a6d38da0d4954531722b3d404ec4ba12c66362471d8f2d4f8905e2f9"
+    },
+    {
+      "path": "assets/chars/w2_body.jpg",
+      "bytes": 206701,
+      "sha256": "89539878e2a74b871a64be3dd42c696159ead897f126c8284f45e32c2fb05a97"
+    },
+    {
+      "path": "assets/chars/w2_body_n.jpg",
+      "bytes": 639562,
+      "sha256": "56717a14f7440b7416b12d0d3e54ed4968003151d8b0134cc8f0cb8e3ffcb487"
+    },
+    {
+      "path": "assets/chars/w2_body_smooth.res",
+      "bytes": 321336,
+      "sha256": "dab3ee6af44cc7722c7cf818714bb2b8c55376d9d6449748a2a731123ab0e689"
+    },
+    {
+      "path": "assets/chars/w2_hair.png",
+      "bytes": 1363361,
+      "sha256": "10a4229ae4ef1ab4f82dce6802c204b780fa25cfcb6d570fe3d5223860fb65d5"
+    },
+    {
+      "path": "assets/chars/w2_head.jpg",
+      "bytes": 680274,
+      "sha256": "37e5756f9ebd09d260c1cb70551ae5582a331ec0ff56d724f214e0f6e60b54f5"
+    },
+    {
+      "path": "assets/chars/w2_head_n.jpg",
+      "bytes": 695316,
+      "sha256": "ef1b92f95ac3562ed9f2e57150344395fa6af376d8df3b33361dd778488f8e77"
+    },
+    {
+      "path": "assets/chars/w3.fbx",
+      "bytes": 501552,
+      "sha256": "a484e5b447a7297cb12b71e5d2d7dee94d789d7a8d1a43db5afaef632f433e80"
+    },
+    {
+      "path": "assets/chars/w3_body.jpg",
+      "bytes": 891234,
+      "sha256": "5a026d883b0e5b0940ea039ab9c2d8dbf4e962bcb3b3e6a95aef74625ad650d6"
+    },
+    {
+      "path": "assets/chars/w3_body_n.jpg",
+      "bytes": 750294,
+      "sha256": "907d4ebcfb2888b962f6a93f6539a2969397f7031cb81234d7a0e88d30247f22"
+    },
+    {
+      "path": "assets/chars/w3_body_smooth.res",
+      "bytes": 317365,
+      "sha256": "3be0ef93042eb56e1998401fa8851d1bafd74b4487815e82f28301f2ddbeefee"
+    },
+    {
+      "path": "assets/chars/w3_head.jpg",
+      "bytes": 669398,
+      "sha256": "3355d97354cca33551762cb91b4c361b43d09106402fa24e60b7e68fa312506d"
+    },
+    {
+      "path": "assets/chars/w3_head_n.jpg",
+      "bytes": 701432,
+      "sha256": "a2ae98e55316bc5c3086aca666f290d37c3da7c05b5f4aa25630662bf540ab72"
+    },
+    {
+      "path": "assets/garments/condemned/license.txt",
+      "bytes": 756,
+      "sha256": "be40f6070b812fff272304940b649b7493f4716798f25c6a0f0035565c9825fb"
+    },
+    {
+      "path": "assets/garments/condemned/scene.bin",
+      "bytes": 497256,
+      "sha256": "01e22e6ef409b5355063f999643d39674611687b95a32a4ee75bfb0cc62fd6bc"
+    },
+    {
+      "path": "assets/garments/condemned/scene.gltf",
+      "bytes": 5395,
+      "sha256": "f4971275df21985166140040f6eea0cf77ce78418cb927f56911bb81907ac05c"
+    },
+    {
+      "path": "assets/garments/condemned/textures/lambert2SG_baseColor.png",
+      "bytes": 3538960,
+      "sha256": "49206e60d3849901651626c102cd7d0ffeb2866778d9a42e83ceb8a0fe85698e"
+    },
+    {
+      "path": "assets/garments/condemned.res",
+      "bytes": 252380,
+      "sha256": "08556c8a5670774d3901e1b5ac5e401ae29083a784f1a02bf811c1d8278a6a4f"
+    },
+    {
+      "path": "assets/garments/condemned.unmended.res",
+      "bytes": 257137,
+      "sha256": "cca2f62445d58a36b8efaf5e2ad2154a3b1a956c60b002f41074a381dd87ff45"
+    },
+    {
+      "path": "assets/garments/condemned.untailored.res",
+      "bytes": 254867,
+      "sha256": "f3e5f59b57237135e0d4afc29b144273df095b95d49cb49fbda77b656528189f"
+    },
+    {
+      "path": "assets/garments/officer/license.txt",
+      "bytes": 784,
+      "sha256": "cb0c22e5b2f92f25e70aeb3242baeec74b977d12a08227b16778e5ebcb8da97a"
+    },
+    {
+      "path": "assets/garments/officer/scene.bin",
+      "bytes": 10555464,
+      "sha256": "329f531095bb3ca18d735e1437640f06b261a10a8b0db3062986d0dd33043e0c"
+    },
+    {
+      "path": "assets/garments/officer/scene.gltf",
+      "bytes": 18369,
+      "sha256": "1f3feb0d35fab70a636595dcbee80b16628d7939d2dc51b1ebaa6696e8f55b2a"
+    },
+    {
+      "path": "assets/garments/officer/textures/beltAndButtons_baseColor.png",
+      "bytes": 59356,
+      "sha256": "ed4aa885b9ce78619cb72d81fbe9d6456a2beb9dc9811669c0690185b34b129c"
+    },
+    {
+      "path": "assets/garments/officer/textures/beltAndButtons_metallicRoughness.png",
+      "bytes": 56558,
+      "sha256": "28a9b11993bad7bc424d52a726f480eec9a1de01b94a43f4196c654f1982292d"
+    },
+    {
+      "path": "assets/garments/officer/textures/beltAndButtons_normal.png",
+      "bytes": 197119,
+      "sha256": "a9c7bdd42d75ceeb4e161af17294a82c31ed1db3f4045c19b5757b15239e9d7e"
+    },
+    {
+      "path": "assets/garments/officer/textures/belt_baseColor.png",
+      "bytes": 590,
+      "sha256": "f16f670d085089a92282911073dd23b09bdd9475b7d4e7ec63a07d594ea3594f"
+    },
+    {
+      "path": "assets/garments/officer/textures/belt_metallicRoughness.png",
+      "bytes": 7147,
+      "sha256": "69cffd943130f17612699a19282ebf87b36ae09130b967de1c7b6f83606912f9"
+    },
+    {
+      "path": "assets/garments/officer/textures/belt_normal.png",
+      "bytes": 41324,
+      "sha256": "429f044a51f90499f417b4ed94c8247ff643a109744448f0265ba02e912aeaed"
+    },
+    {
+      "path": "assets/garments/officer/textures/coat_baseColor.png",
+      "bytes": 2127202,
+      "sha256": "06d1710da31d6e2a15a458fafd3c8bd5b3c70a67f940019691ef7806e2eb5103"
+    },
+    {
+      "path": "assets/garments/officer/textures/coat_metallicRoughness.png",
+      "bytes": 594525,
+      "sha256": "9b8af62b6985c1aec3da50086ccce5453045fe920b302ed21f2f58c3e5157b0b"
+    },
+    {
+      "path": "assets/garments/officer/textures/coat_normal.png",
+      "bytes": 3441529,
+      "sha256": "869bba6c4ddf9a5ee98fd0cd0f4351df3779f8ae04cd162b9f728f02915fd02d"
+    },
+    {
+      "path": "assets/garments/officer/textures/trousers_baseColor.png",
+      "bytes": 124187,
+      "sha256": "c9ac220e6a2488c892c460deecf5e92908d66dc4b6541683ddca5eed6beafb32"
+    },
+    {
+      "path": "assets/garments/officer/textures/trousers_metallicRoughness.png",
+      "bytes": 364564,
+      "sha256": "df9b9af25759a669698bbdc9393c108f0e81cea7aef7563b20e175c63247b96a"
+    },
+    {
+      "path": "assets/garments/officer/textures/trousers_normal.png",
+      "bytes": 2442458,
+      "sha256": "b5e79be60c22602c9083219438a2b2b7f5ec3190e5be177aa57193f0a72c0624"
+    },
+    {
+      "path": "assets/garments/officer.res",
+      "bytes": 1074229,
+      "sha256": "03b859f3dc87d028ce4867e30251ecf5502b03fac9ff1223500fffd62d6089a1"
+    },
+    {
+      "path": "assets/garments/officer.unmended.res",
+      "bytes": 2123521,
+      "sha256": "8e7ce0bc08183063ff82d73550b4bf751b37f48650850377b92b8d717bd4e38f"
+    },
+    {
+      "path": "assets/garments/officer.untailored.res",
+      "bytes": 1070917,
+      "sha256": "93af31f0778d1398a9ca3f5b094b3d8f8be319b9661bded1ec6659eafa5ef847"
+    },
+    {
+      "path": "assets/garments/soldier/license.txt",
+      "bytes": 796,
+      "sha256": "f8115782c7abe2980650665a493e1078a0be4deca6286ce277e238ccc90b0c75"
+    },
+    {
+      "path": "assets/garments/soldier/scene.bin",
+      "bytes": 20731504,
+      "sha256": "1fefd4cfaf3b846448f82693b4b9b0474a137bc4c89d9fa2d039d11f242218db"
+    },
+    {
+      "path": "assets/garments/soldier/scene.gltf",
+      "bytes": 12410,
+      "sha256": "627ec636ce29b93cb73177df3cadc4a47c77d99a492b78c70014edad99f7fac6"
+    },
+    {
+      "path": "assets/garments/soldier/textures/material_baseColor.png",
+      "bytes": 10113847,
+      "sha256": "a0bd8697fb0306b6cd3bd4c127449b34261afce3a0c3ccc79239a76e6a7c723b"
+    },
+    {
+      "path": "assets/garments/soldier.res",
+      "bytes": 886135,
+      "sha256": "1bf50a98c80928672e1758292a47a9a14ba1e0589347199a4b721f6e686114e0"
+    },
+    {
+      "path": "assets/garments/soldier.unmended.res",
+      "bytes": 2008520,
+      "sha256": "c62432775f5e2c6711f692176bdfc3ad20560d0e67b011f90f1528914517ac1d"
+    },
+    {
+      "path": "assets/garments/soldier.untailored.res",
+      "bytes": 880741,
+      "sha256": "1f3b7a1b1fade68af90b52381b3c11666e37c60f129db50338e990f902681321"
+    },
+    {
+      "path": "assets/garments/townsmen/license.txt",
+      "bytes": 716,
+      "sha256": "589e60f62a49b3269084bd62146ce18ebd3a54c22fdacd2fc0432f759ea40e16"
+    },
+    {
+      "path": "assets/garments/townsmen/scene.bin",
+      "bytes": 7369104,
+      "sha256": "b399ab6a718b23e643373794dcfcef9015fbee2ce5de33e2147a7bc1e8a9fc28"
+    },
+    {
+      "path": "assets/garments/townsmen/scene.gltf",
+      "bytes": 6717,
+      "sha256": "52ccd1be18840225e1f6c84f6397f521c5857c1cf71a5a37c95dbb91e600a9f8"
+    },
+    {
+      "path": "assets/garments/townsmen/textures/Collar_FRONT_5309977_baseColor.jpeg",
+      "bytes": 4198493,
+      "sha256": "d46ca71b2590acf83a2bbe093b5f6c0077de37a662cb3f79d9e78aea98411c7f"
+    },
+    {
+      "path": "assets/garments/townsmen/textures/Collar_FRONT_5309977_metallicRoughness.png",
+      "bytes": 5469901,
+      "sha256": "cfee325c9689a4790553b083c12c25724059ef9aa62f96206e5282f761f32138"
+    },
+    {
+      "path": "assets/garments/townsmen/textures/Collar_FRONT_5309977_normal.png",
+      "bytes": 27403023,
+      "sha256": "a93e8e8111cdba456595a89c92fe0a17c64b9b8d72a73980a406c9a45a29fa19"
+    },
+    {
+      "path": "assets/hdri/goegap_1k.hdr",
+      "bytes": 1361485,
+      "sha256": "56bb97ac7fcbfcbc91116adfb96e26b9da54475dabb7ec2c442f41bf99cda085"
+    },
+    {
+      "path": "assets/metahuman/condemned/cards/Eyebrows_M_Unruly.fbx",
+      "bytes": 388224,
+      "sha256": "d0e26ad70cdff8ef408a2dcec1b3528fc715de29a15f058c600ca9fedf7a75ea"
+    },
+    {
+      "path": "assets/metahuman/condemned/cards/Eyebrows_M_Unruly_cards.png",
+      "bytes": 3409949,
+      "sha256": "c3cbecaf70cf085e9bbf3483502e5929a08f1c663f6d7a6b9c245239683fe079"
+    },
+    {
+      "path": "assets/metahuman/condemned/cards/Hair_S_Messy.fbx",
+      "bytes": 3744752,
+      "sha256": "0a6df6b626adeb5ccb7da6e2bf1868255e94f14e7256a2f879424fb6329d85bf"
+    },
+    {
+      "path": "assets/metahuman/condemned/cards/Hair_S_Messy_cards.png",
+      "bytes": 1857337,
+      "sha256": "7e82d20ab69c1cf4e972bccc4e04c12d6bd63f1deaa9781091ead153c4a8b006"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Condemned.png",
+      "bytes": 745949,
+      "sha256": "9bf1d28a59c552e91682c8eaf1b57ede7c91dbefd34a247750055509b2a650e1"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/ExportManifest.json",
+      "bytes": 1086,
+      "sha256": "aa4dfa449c0131e71dd08ca65c5a4ad08e67d30bec7ef6783bc4a9770bf19a3d"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Body_Basecolor.png",
+      "bytes": 3677808,
+      "sha256": "db8e58bdb1b7dffa0bea29e848b7b43ccddad5a669831d2121ee4c202996d821"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Body_Normal.png",
+      "bytes": 7569276,
+      "sha256": "687660fa4eaab7873778a6a32e42bc659137434877b83f6ac2fbe82f3dcbe1f8"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Body_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Eyelashes_Color.png",
+      "bytes": 542118,
+      "sha256": "4f9a3c427794b55f3c2787ab4a832acbb274f1cc5ebec78e191bf664276adebd"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Eyes_Color.png",
+      "bytes": 2448045,
+      "sha256": "05b7f3f0d069d8f0b4fe7042a47c75663f8e4ab1b62796bf883ec9aefe2f0bdd"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Eyes_Normal.png",
+      "bytes": 5745486,
+      "sha256": "6cce7eba8733b613022557833b1eef351669af0e44c043731629213eef1508e5"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Basecolor.png",
+      "bytes": 3845067,
+      "sha256": "b0bdbbc2f2c5f56230dc57f1dff8f9fa9b435fa6243cd4aa6522bf8526a070d0"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Basecolor_Animated_CM1.png",
+      "bytes": 4745101,
+      "sha256": "d22b4fadee88af6d7cdc85880308bc7f370f385c1a68a7f512da86d0151ae1de"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Basecolor_Animated_CM2.png",
+      "bytes": 4788295,
+      "sha256": "a7a47d79a70c384e3be34ae5db610de813463812ce3aee8044d857c65351d5de"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Basecolor_Animated_CM3.png",
+      "bytes": 4180171,
+      "sha256": "46bdc4b137f73b27ace98b2fc43496285c4f01b09ccce72b83ca9b9cff588cd7"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Basecolor_tuned.png",
+      "bytes": 3225776,
+      "sha256": "0c24b3e1f61f8dfc02298b51ae3fe6ffcd007e392f14765a0091f2453c17350d"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Normal.png",
+      "bytes": 7175272,
+      "sha256": "b155bba9324434509de7a0f8caf629ead807f7b19a5c61fcf7b9bf98d5dc4925"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Normal_Animated_WM1.png",
+      "bytes": 7478192,
+      "sha256": "a78e7213b51d6813b7971805c2b42325325797c11f542cd12ecdb2860a473672"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Normal_Animated_WM2.png",
+      "bytes": 7492234,
+      "sha256": "97c6e4f4397114b04bc967f1030294b4abfac0f4110157a79c1ab922873847b2"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_Normal_Animated_WM3.png",
+      "bytes": 7363277,
+      "sha256": "80fb74b2f0bbe115ddfc99dff3d09bbb9e8404e562dc748b9430957a511a5d6e"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Head_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Teeth_Color.png",
+      "bytes": 1081993,
+      "sha256": "41283c44f4be99c4728af75a2715d29876ea9032dbe9235b9786d9382f28c75e"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Maps/Teeth_Normal.png",
+      "bytes": 6640733,
+      "sha256": "4d6c96ee5e695143701a0f298e62bc0ad2e2a3fbd3b86793c315b04be33310a6"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm13_msk_01.tga",
+      "bytes": 7669,
+      "sha256": "2e6cd7276725307a0b44e1481f372fd1b26c30d2a06db8570fabbf2b316f847a"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm1_msk_01.tga",
+      "bytes": 26044,
+      "sha256": "d14a7fda7619bc394ae61b7c2474746ec37852bfa874d077d4a0ff52c59cb5e8"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm1_msk_02.tga",
+      "bytes": 42023,
+      "sha256": "fcfee888c589fc5236c47674cab85abcbcc38391ebd558d3d959d00d06a5da42"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm1_msk_03.tga",
+      "bytes": 80264,
+      "sha256": "27afc81aec9b4f11112b49d83e4d2951ff47c1ebadc466c8144eeb62cd6dba8a"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm1_msk_04.tga",
+      "bytes": 12622,
+      "sha256": "c0dff7a5c3ad91e307d06663d4e986b97ea359da70f8606cfd7305a14a39e593"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm2_msk_01.tga",
+      "bytes": 28835,
+      "sha256": "f193f192007f6ebdd948aabaf5a8a4a72d4bb582a2136699bdeb537d7749352b"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm2_msk_02.tga",
+      "bytes": 76658,
+      "sha256": "0bfe847cc026a5320cac4e0cc1b7a0e8eb3a2e66f045fc144d596573bceaa512"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm2_msk_03.tga",
+      "bytes": 21105,
+      "sha256": "5cbd801fcce1f1607d4cced06f1048b5fa69619c746419e47af3d046237ae854"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm3_msk_01.tga",
+      "bytes": 24465,
+      "sha256": "65e2d7b0ff9100bcbdeeed3bd1f261cc8cbf38e597d8aa0eca38f80fd01e9617"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/Masks/head_wm3_msk_02.tga",
+      "bytes": 47759,
+      "sha256": "6ec806ec176389d619a979f7e220d851a10c2279ef7668b2daea4d01d08b0763"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/body.dna",
+      "bytes": 4396279,
+      "sha256": "906ea3ada6c33271ef300272eff1ac1ed1f7920a6276891cb7b591e08d830561"
+    },
+    {
+      "path": "assets/metahuman/condemned/dcc/Condemned/head.dna",
+      "bytes": 11273985,
+      "sha256": "11e2b7b19fbfeb2a6c99fd27f4ef12a07f5967efd6ac70aab8822a0bb1c66ff7"
+    },
+    {
+      "path": "assets/metahuman/condemned/face.res",
+      "bytes": 83866101,
+      "sha256": "61c35e27d43b32719d52d0bb2fdfed7443efe97713d1bc5e265ef4ab75ff58a2"
+    },
+    {
+      "path": "assets/metahuman/condemned/face_runtime.res",
+      "bytes": 39205563,
+      "sha256": "51d46101b19d382c0700f5163d59121519e1870ee07d57fcca61086d219fe991"
+    },
+    {
+      "path": "assets/metahuman/condemned/fbx/arkit_baked.fbx",
+      "bytes": 25458320,
+      "sha256": "3f6ba847183f711255a5900ca243e7f039f1206140b8c848510e2cd82f66b65c"
+    },
+    {
+      "path": "assets/metahuman/condemned/fbx/face.fbx",
+      "bytes": 4183440,
+      "sha256": "a34b3a83b5ad98faf1265d38133eb00b980a74d364541b5f8d38a0f1e73b88b5"
+    },
+    {
+      "path": "assets/metahuman/condemned/hair_runtime.res",
+      "bytes": 1132999,
+      "sha256": "70ed5ba8fa9dd81a49d36ded2fa1b4c2f33495f79c87dd8c42b920bf5ce0acf6"
+    },
+    {
+      "path": "assets/metahuman/officer/arkit_map_curves.json",
+      "bytes": 275158,
+      "sha256": "73dbbea1afc5c4f64d0f7e1ae4eb2ee3a25031f028208593782c42a5bb6f350f"
+    },
+    {
+      "path": "assets/metahuman/officer/cards/Eyebrows_M_Natural.fbx",
+      "bytes": 341520,
+      "sha256": "cbf05a8c668e5470c7be71039b454464ccc8da66bb22b92a198037d45dce1a26"
+    },
+    {
+      "path": "assets/metahuman/officer/cards/Eyebrows_M_Natural_cards.png",
+      "bytes": 1462029,
+      "sha256": "2ef304799e2838a3491512f13e361237650e32bdd117546885affcff6995adc3"
+    },
+    {
+      "path": "assets/metahuman/officer/cards/Hair_S_Clean.fbx",
+      "bytes": 3114464,
+      "sha256": "678bb454bf9be86afc1bb2708b726523125a90459454278d8ab0aef71e90e105"
+    },
+    {
+      "path": "assets/metahuman/officer/cards/Hair_S_Clean_cards.png",
+      "bytes": 2097696,
+      "sha256": "cdc0f2cd251ec51c8d23af9174b31e4aa7cad74c7be063e4fca92b6498f1ed09"
+    },
+    {
+      "path": "assets/metahuman/officer/cards/Mustache_S_Full.fbx",
+      "bytes": 1023776,
+      "sha256": "85f480a2c3356cba2ea919652600790f3cd9ee40519c63b3c4ec2e667910fd48"
+    },
+    {
+      "path": "assets/metahuman/officer/cards/Mustache_S_Full_cards.png",
+      "bytes": 1598771,
+      "sha256": "0f6c8491deed00bb8ceca4eda1be0176989c5a8b4342a5c808947f31b5202263"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/ExportManifest.json",
+      "bytes": 1084,
+      "sha256": "22736930e25c1b102dcdd1405e9ffcf40b008183fab95102f89fad49a931f086"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Body_Basecolor.png",
+      "bytes": 2552982,
+      "sha256": "dfc5a8093ee56123d85151adbd2a897f59d66c8e45c7c6c04cfac9d05f8e3ce1"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Body_Normal.png",
+      "bytes": 7545580,
+      "sha256": "6334f2fde885dca8dfc16a7da5b9ce0753a16ccb313576a658ae55a35d8e7fb1"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Body_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Eyelashes_Color.png",
+      "bytes": 542118,
+      "sha256": "4f9a3c427794b55f3c2787ab4a832acbb274f1cc5ebec78e191bf664276adebd"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Eyes_Color.png",
+      "bytes": 2209298,
+      "sha256": "c497c9514290de1558f71bb2c6ab0ffe9f664813836090c20b225f0d7b3deb70"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Eyes_Normal.png",
+      "bytes": 5745486,
+      "sha256": "6cce7eba8733b613022557833b1eef351669af0e44c043731629213eef1508e5"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Basecolor.png",
+      "bytes": 4212160,
+      "sha256": "c2ab86f9f4ea229ea36d35c52982312196adb9e0ecd1656475c270a193f9a668"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Basecolor_Animated_CM1.png",
+      "bytes": 5277675,
+      "sha256": "98956f2b1bf3941c1bafd56c4f18fc9b16f9c1113cdf126279577ad07aff6c39"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Basecolor_Animated_CM2.png",
+      "bytes": 5532145,
+      "sha256": "a06baa9ab09b90c55fa4aac785cc693ff0f4d9b495b2e112febe062278ed5ff7"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Basecolor_Animated_CM3.png",
+      "bytes": 4816286,
+      "sha256": "347742ec5b36cae04671585eeb05d3fe6a3f01a3be55888815c66498f50e98ee"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Basecolor_tuned.png",
+      "bytes": 3554721,
+      "sha256": "9adcd1b1e0dca532f55b5a641779ae5698d6dd5b137b1f6617e0f3e48db72580"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Normal.png",
+      "bytes": 7774271,
+      "sha256": "64c3ea4162525054d9c431199595c3373bd28d8ea87b107c21283daff89511f1"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Normal_Animated_WM1.png",
+      "bytes": 8043976,
+      "sha256": "b096686e2e66f20a06070e35132d567228d4e7804e507a99b4e6d72d683972c5"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Normal_Animated_WM2.png",
+      "bytes": 8172532,
+      "sha256": "ffe0894a6ccc48ac2f010686712c7710661d55227cd8207b6e9a40b5b5178afb"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_Normal_Animated_WM3.png",
+      "bytes": 7906304,
+      "sha256": "b551ca1eb7635b9e2d7ba87c409ef6ce483c0e0be29e0128fd95939693d1adf0"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Head_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Teeth_Color.png",
+      "bytes": 1073006,
+      "sha256": "f475f7851bbed425ea1a95f76f84a304e6f67f7679976db495eb587a1473edc9"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Maps/Teeth_Normal.png",
+      "bytes": 6640733,
+      "sha256": "4d6c96ee5e695143701a0f298e62bc0ad2e2a3fbd3b86793c315b04be33310a6"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm13_msk_01.tga",
+      "bytes": 7669,
+      "sha256": "2e6cd7276725307a0b44e1481f372fd1b26c30d2a06db8570fabbf2b316f847a"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm1_msk_01.tga",
+      "bytes": 26044,
+      "sha256": "d14a7fda7619bc394ae61b7c2474746ec37852bfa874d077d4a0ff52c59cb5e8"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm1_msk_02.tga",
+      "bytes": 42023,
+      "sha256": "fcfee888c589fc5236c47674cab85abcbcc38391ebd558d3d959d00d06a5da42"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm1_msk_03.tga",
+      "bytes": 80264,
+      "sha256": "27afc81aec9b4f11112b49d83e4d2951ff47c1ebadc466c8144eeb62cd6dba8a"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm1_msk_04.tga",
+      "bytes": 12622,
+      "sha256": "c0dff7a5c3ad91e307d06663d4e986b97ea359da70f8606cfd7305a14a39e593"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm2_msk_01.tga",
+      "bytes": 28835,
+      "sha256": "f193f192007f6ebdd948aabaf5a8a4a72d4bb582a2136699bdeb537d7749352b"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm2_msk_02.tga",
+      "bytes": 76658,
+      "sha256": "0bfe847cc026a5320cac4e0cc1b7a0e8eb3a2e66f045fc144d596573bceaa512"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm2_msk_03.tga",
+      "bytes": 21105,
+      "sha256": "5cbd801fcce1f1607d4cced06f1048b5fa69619c746419e47af3d046237ae854"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm3_msk_01.tga",
+      "bytes": 24465,
+      "sha256": "65e2d7b0ff9100bcbdeeed3bd1f261cc8cbf38e597d8aa0eca38f80fd01e9617"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/Masks/head_wm3_msk_02.tga",
+      "bytes": 47759,
+      "sha256": "6ec806ec176389d619a979f7e220d851a10c2279ef7668b2daea4d01d08b0763"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/OfficerW.png",
+      "bytes": 722845,
+      "sha256": "5979446ef4290c8c2cf410aacc708b1584cfd903bb027d7c0230ef2ba37b96c7"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/body.dna",
+      "bytes": 4473685,
+      "sha256": "ab9179d669a835b9aedb6bed08c7e08a0d09e8509c37f53484c3bfc00d07edfa"
+    },
+    {
+      "path": "assets/metahuman/officer/dcc/OfficerW/head.dna",
+      "bytes": 11273841,
+      "sha256": "e307b2b563b0066a2364a0941f00eadcd77eb97869695bc1bc9df80d309d4716"
+    },
+    {
+      "path": "assets/metahuman/officer/dna/OfficerW_Body.dna",
+      "bytes": 4473685,
+      "sha256": "ab9179d669a835b9aedb6bed08c7e08a0d09e8509c37f53484c3bfc00d07edfa"
+    },
+    {
+      "path": "assets/metahuman/officer/dna/OfficerW_Head.dna",
+      "bytes": 11273841,
+      "sha256": "e307b2b563b0066a2364a0941f00eadcd77eb97869695bc1bc9df80d309d4716"
+    },
+    {
+      "path": "assets/metahuman/officer/face.res",
+      "bytes": 83854586,
+      "sha256": "aefd8d3ea07e155dc971154f65685c188c9390ab548c3f7196e6314bdaa0fa21"
+    },
+    {
+      "path": "assets/metahuman/officer/face_runtime.res",
+      "bytes": 49610652,
+      "sha256": "e0a6c2c47e30211e7dfeae6991985e6ef84e62485f75847cace88f7de2c7d485"
+    },
+    {
+      "path": "assets/metahuman/officer/fbx/arkit_baked.fbx",
+      "bytes": 26643216,
+      "sha256": "cfc58eb94b135150eb31e0242c01f8c88ca4bdc911552bb0239a1bbb674522a5"
+    },
+    {
+      "path": "assets/metahuman/officer/fbx/face.fbx",
+      "bytes": 4183504,
+      "sha256": "c4bf7e09d54a37a6684ceae7a3d7e59d2a7f80d76f289cb6c69ba1f54e8b403f"
+    },
+    {
+      "path": "assets/metahuman/officer/hair_runtime.res",
+      "bytes": 897243,
+      "sha256": "5a6260f4a0ad8ca72d5334692f4a806017cc121c961c296d132616dcbefbe61f"
+    },
+    {
+      "path": "assets/metahuman/soldier/cards/Eyebrows_M_Thick.fbx",
+      "bytes": 241712,
+      "sha256": "4a177e25a12b162e75c9cd63f7a03c52d8150f6dd10dcf6e5fccb0bfc5ce5623"
+    },
+    {
+      "path": "assets/metahuman/soldier/cards/Eyebrows_M_Thick_cards.png",
+      "bytes": 2178433,
+      "sha256": "45402303e7a44a90da7b1e3b7624cb8f36715cce5f33429afd158ec19ab1563f"
+    },
+    {
+      "path": "assets/metahuman/soldier/cards/Hair_S_BrushCut.fbx",
+      "bytes": 3538656,
+      "sha256": "cf73db9cf7170a61d03f74a1dde4337c58f01fb8806ee1d8fcfc27c8870a6306"
+    },
+    {
+      "path": "assets/metahuman/soldier/cards/Hair_S_BrushCut_cards.png",
+      "bytes": 4386574,
+      "sha256": "ece680ba9df69c4256d6768a63e5d3924c5ab6a8a6552159fba5d27daaf59c90"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/ExportManifest.json",
+      "bytes": 1082,
+      "sha256": "c8473f98786474acce6db92d9305093ac530aa7ff7293d3a4d8f1c8ff072a976"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Body_Basecolor.png",
+      "bytes": 3557694,
+      "sha256": "f2afaf47ac35038f8c8a6750a326ed3f69ca96eefe9421508339951707547bdf"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Body_Normal.png",
+      "bytes": 8381289,
+      "sha256": "9f180ab7f98e5ce8d39de6a6c628d05ce68a81cbd5d8494fd6b1ba6cfc4f030d"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Body_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Eyelashes_Color.png",
+      "bytes": 542118,
+      "sha256": "4f9a3c427794b55f3c2787ab4a832acbb274f1cc5ebec78e191bf664276adebd"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Eyes_Color.png",
+      "bytes": 3187568,
+      "sha256": "ea69a3900e30677ea94e841f6f6e16d73df9b2279cb474c197e09fa0762ed7a3"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Eyes_Normal.png",
+      "bytes": 5745486,
+      "sha256": "6cce7eba8733b613022557833b1eef351669af0e44c043731629213eef1508e5"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Basecolor.png",
+      "bytes": 3872092,
+      "sha256": "f3208f569cbf5f4f119d9bc9f0ff1cb02e5411fc307dc6bed6f92bc7c490fdb2"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Basecolor_Animated_CM1.png",
+      "bytes": 5436796,
+      "sha256": "f2b8a7bf820189bfefb9406bcb30bcd1fe9fb31784b5756748506d71a2608218"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Basecolor_Animated_CM2.png",
+      "bytes": 5304315,
+      "sha256": "74d5a40a5888f68ab7d442d347ea3aae858aa2ed431e85a1375bb1a76b97e478"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Basecolor_Animated_CM3.png",
+      "bytes": 4839239,
+      "sha256": "bc1af19779a641c23cfb0e9120a39ff9a301eefad5b61abe9fe1104f3b4ecffc"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Basecolor_tuned.png",
+      "bytes": 3129341,
+      "sha256": "ae82db16fca8b4b278550308365d2cb46cd48b832e76a1eb21c922a6fa6fb053"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Normal.png",
+      "bytes": 7871870,
+      "sha256": "f3732bd4fa90f151649ae51489ad084f420b014677aeb4f1a9a53fdd04e47d90"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Normal_Animated_WM1.png",
+      "bytes": 8045860,
+      "sha256": "0e9d2b1c7133922fe92869fd71da41a96855cd854db53a745343e55e053c22dd"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Normal_Animated_WM2.png",
+      "bytes": 8130192,
+      "sha256": "627bb07b4bd58f0e29b3e0727d114882257b7bed74c50320d9e6b066fd988c6d"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_Normal_Animated_WM3.png",
+      "bytes": 7964788,
+      "sha256": "476546669cdb5b8575d9e8ee4ea0bc3328b7508f8a8df107690d1f9a741312af"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Head_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Teeth_Color.png",
+      "bytes": 1060284,
+      "sha256": "517dd9d06f697f8aed3e10d9ea8d563dcc57c617a741c13f57beb1e4468b7360"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Maps/Teeth_Normal.png",
+      "bytes": 6640733,
+      "sha256": "4d6c96ee5e695143701a0f298e62bc0ad2e2a3fbd3b86793c315b04be33310a6"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm13_msk_01.tga",
+      "bytes": 7669,
+      "sha256": "2e6cd7276725307a0b44e1481f372fd1b26c30d2a06db8570fabbf2b316f847a"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm1_msk_01.tga",
+      "bytes": 26044,
+      "sha256": "d14a7fda7619bc394ae61b7c2474746ec37852bfa874d077d4a0ff52c59cb5e8"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm1_msk_02.tga",
+      "bytes": 42023,
+      "sha256": "fcfee888c589fc5236c47674cab85abcbcc38391ebd558d3d959d00d06a5da42"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm1_msk_03.tga",
+      "bytes": 80264,
+      "sha256": "27afc81aec9b4f11112b49d83e4d2951ff47c1ebadc466c8144eeb62cd6dba8a"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm1_msk_04.tga",
+      "bytes": 12622,
+      "sha256": "c0dff7a5c3ad91e307d06663d4e986b97ea359da70f8606cfd7305a14a39e593"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm2_msk_01.tga",
+      "bytes": 28835,
+      "sha256": "f193f192007f6ebdd948aabaf5a8a4a72d4bb582a2136699bdeb537d7749352b"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm2_msk_02.tga",
+      "bytes": 76658,
+      "sha256": "0bfe847cc026a5320cac4e0cc1b7a0e8eb3a2e66f045fc144d596573bceaa512"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm2_msk_03.tga",
+      "bytes": 21105,
+      "sha256": "5cbd801fcce1f1607d4cced06f1048b5fa69619c746419e47af3d046237ae854"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm3_msk_01.tga",
+      "bytes": 24465,
+      "sha256": "65e2d7b0ff9100bcbdeeed3bd1f261cc8cbf38e597d8aa0eca38f80fd01e9617"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Masks/head_wm3_msk_02.tga",
+      "bytes": 47759,
+      "sha256": "6ec806ec176389d619a979f7e220d851a10c2279ef7668b2daea4d01d08b0763"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/Soldier.png",
+      "bytes": 1008626,
+      "sha256": "bb4dc7d0d7712dbb0f6e42bdef82d7d113bd3a4191aa245e6471b736b5765782"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/body.dna",
+      "bytes": 4452415,
+      "sha256": "ba3f493877af6657b7dfe6751ac328240969e33a0e6a249caa4b949627946587"
+    },
+    {
+      "path": "assets/metahuman/soldier/dcc/Soldier/head.dna",
+      "bytes": 11273817,
+      "sha256": "c99fef779b738dccc5d78f660576fd0330de10aeab2dcd15eea3affeafc7a20f"
+    },
+    {
+      "path": "assets/metahuman/soldier/face.res",
+      "bytes": 84097375,
+      "sha256": "7393d31dad6e6ca317da5058d35d53743ce8422c6b3b2e02da0cce43424697be"
+    },
+    {
+      "path": "assets/metahuman/soldier/face_runtime.res",
+      "bytes": 38644268,
+      "sha256": "e0159dbc496fa530c1ded3ee126c16c64ecaf53cc21efd3d6df30647a0b200e9"
+    },
+    {
+      "path": "assets/metahuman/soldier/fbx/arkit_baked.fbx",
+      "bytes": 25464096,
+      "sha256": "7c89aed3d74dd601278510cf04704cd3ee8fc24cddd3d076cfe05820ae098f6c"
+    },
+    {
+      "path": "assets/metahuman/soldier/fbx/face.fbx",
+      "bytes": 4183472,
+      "sha256": "2a2217283a7a95059a60f6d551709a8be77aaba92549c951ac6ffd1a6d884716"
+    },
+    {
+      "path": "assets/metahuman/soldier/hair_runtime.res",
+      "bytes": 1056945,
+      "sha256": "3406ffab6672a105757773273246734e067a3e92afade94d28e614bd0eb4532d"
+    },
+    {
+      "path": "assets/metahuman/w1/cards/Eyebrows_M_Dense.fbx",
+      "bytes": 387264,
+      "sha256": "05e7e08c64b8c0863f1460700d10140fa863cbd09783760f9c42c8a393420c0c"
+    },
+    {
+      "path": "assets/metahuman/w1/cards/Eyebrows_M_Dense_cards.png",
+      "bytes": 867947,
+      "sha256": "b98b02715e20ec053b5fff2f1bda26b136f1f0290ecb0e6c9645086a0f0a0a7f"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Boatman.png",
+      "bytes": 983099,
+      "sha256": "abf3583ff6e3ea6cb2b62c212ad7a74d6787027c1d2d4c5e461107325c9b8df6"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/ExportManifest.json",
+      "bytes": 1082,
+      "sha256": "1a93f9e45df6486e4b7d76fbe03587a66db5c21bf15f66237032a2a22ce30587"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Body_Basecolor.png",
+      "bytes": 2628696,
+      "sha256": "3ec40f1876f73caaff36b5b14a8d14925b6ccc3fda398552ab13ad7b1ac2c9bb"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Body_Normal.png",
+      "bytes": 7384844,
+      "sha256": "5a80cc415696fbf57b7dc9d08e105226ad960d9b1e1779c106910664b24639bb"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Body_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Eyelashes_Color.png",
+      "bytes": 542118,
+      "sha256": "4f9a3c427794b55f3c2787ab4a832acbb274f1cc5ebec78e191bf664276adebd"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Eyes_Color.png",
+      "bytes": 2218073,
+      "sha256": "4d0603e5d72fe826976a48c82bb26ff0dc70efdd06ad3ad77a4db470430be399"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Eyes_Normal.png",
+      "bytes": 5745486,
+      "sha256": "6cce7eba8733b613022557833b1eef351669af0e44c043731629213eef1508e5"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Basecolor.png",
+      "bytes": 3465582,
+      "sha256": "47224a5c5ea8cf3ea883c81f8c21d73a69a96eed69d6c34503ee29fbca4c199d"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Basecolor_Animated_CM1.png",
+      "bytes": 4441866,
+      "sha256": "efe2f201f80eb4589bc3519c41886879577b8d03314bf791590fe160aa9c544b"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Basecolor_Animated_CM2.png",
+      "bytes": 4408313,
+      "sha256": "0ad8008cbcb7fe29dc2cc8ae379852214d1f12feec977765d04a2edae848b31d"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Basecolor_Animated_CM3.png",
+      "bytes": 3832140,
+      "sha256": "61a138551537310977117eccb25ed050f460c9c89f033709039cec4193479e6d"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Basecolor_tuned.png",
+      "bytes": 2876961,
+      "sha256": "90f275b79b9b109890b57c69e1bbd6b99240e4d3be93fdc996a68f930191bf69"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Normal.png",
+      "bytes": 7148921,
+      "sha256": "dfccfb8d96348b2058d540558f03661cd033618b3a975532b4790ebe33d1a6f1"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Normal_Animated_WM1.png",
+      "bytes": 7395271,
+      "sha256": "ad6f22af90939b27a4face2ec81e3735a08cd77ea6b1f2d81fe03c8b0f1ede30"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Normal_Animated_WM2.png",
+      "bytes": 7435331,
+      "sha256": "2c491208dedc10b23af12c0bd590612a0d7dc5afdd9278c8702c24fafe21d6d1"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_Normal_Animated_WM3.png",
+      "bytes": 7303157,
+      "sha256": "99d29beb9fd70fb38e9e7c806e9f4b75774daedae07aa31e1e50f6c1e53e736a"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Head_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Teeth_Color.png",
+      "bytes": 1064339,
+      "sha256": "40786f5ac94bd60ef97429f9ca091d0eb6317ee0f22cec10b7174d4c6b845e0a"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Maps/Teeth_Normal.png",
+      "bytes": 6640733,
+      "sha256": "4d6c96ee5e695143701a0f298e62bc0ad2e2a3fbd3b86793c315b04be33310a6"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm13_msk_01.tga",
+      "bytes": 7669,
+      "sha256": "2e6cd7276725307a0b44e1481f372fd1b26c30d2a06db8570fabbf2b316f847a"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm1_msk_01.tga",
+      "bytes": 26044,
+      "sha256": "d14a7fda7619bc394ae61b7c2474746ec37852bfa874d077d4a0ff52c59cb5e8"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm1_msk_02.tga",
+      "bytes": 42023,
+      "sha256": "fcfee888c589fc5236c47674cab85abcbcc38391ebd558d3d959d00d06a5da42"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm1_msk_03.tga",
+      "bytes": 80264,
+      "sha256": "27afc81aec9b4f11112b49d83e4d2951ff47c1ebadc466c8144eeb62cd6dba8a"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm1_msk_04.tga",
+      "bytes": 12622,
+      "sha256": "c0dff7a5c3ad91e307d06663d4e986b97ea359da70f8606cfd7305a14a39e593"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm2_msk_01.tga",
+      "bytes": 28835,
+      "sha256": "f193f192007f6ebdd948aabaf5a8a4a72d4bb582a2136699bdeb537d7749352b"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm2_msk_02.tga",
+      "bytes": 76658,
+      "sha256": "0bfe847cc026a5320cac4e0cc1b7a0e8eb3a2e66f045fc144d596573bceaa512"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm2_msk_03.tga",
+      "bytes": 21105,
+      "sha256": "5cbd801fcce1f1607d4cced06f1048b5fa69619c746419e47af3d046237ae854"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm3_msk_01.tga",
+      "bytes": 24465,
+      "sha256": "65e2d7b0ff9100bcbdeeed3bd1f261cc8cbf38e597d8aa0eca38f80fd01e9617"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/Masks/head_wm3_msk_02.tga",
+      "bytes": 47759,
+      "sha256": "6ec806ec176389d619a979f7e220d851a10c2279ef7668b2daea4d01d08b0763"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/body.dna",
+      "bytes": 4601041,
+      "sha256": "3ce655543b189059a5e4755ed4d4d916e7170d6e6b9c450def3db903548495a1"
+    },
+    {
+      "path": "assets/metahuman/w1/dcc/Boatman/head.dna",
+      "bytes": 11274777,
+      "sha256": "6b80891b8817f5df51b9fb033964b65b33be3ee8789ca9b02f8180b9026ad6d9"
+    },
+    {
+      "path": "assets/metahuman/w1/face.res",
+      "bytes": 39872794,
+      "sha256": "224eed7bcb697c96e818756871fcbfca5e8c2cb167b257b166326c5d5d00d7d4"
+    },
+    {
+      "path": "assets/metahuman/w1/fbx/arkit_baked.fbx",
+      "bytes": 25461728,
+      "sha256": "9b316eed485db75b2e1b0594bf08ae70fffbc4e7c78ef5d2aa4ba6e3c73f87ec"
+    },
+    {
+      "path": "assets/metahuman/w1/fbx/face.fbx",
+      "bytes": 4182160,
+      "sha256": "f9090e3fb3ad1d5dad36615091443ba12dee6b7406e9ea3c2a86395e42450020"
+    },
+    {
+      "path": "assets/metahuman/w2/cards/Beard_S_Full.fbx",
+      "bytes": 1200464,
+      "sha256": "105c51541aa7b1f7a2d973445ca5e97111922736d05db72abf7e3891fd929dec"
+    },
+    {
+      "path": "assets/metahuman/w2/cards/Beard_S_Full_cards.png",
+      "bytes": 1632380,
+      "sha256": "9c9696b499e5c92ae75c0853e7968d3a1bf7a4c04cfe83c1a8971a127d725531"
+    },
+    {
+      "path": "assets/metahuman/w2/cards/Eyebrows_M_Full.fbx",
+      "bytes": 421280,
+      "sha256": "8db260d0533f161603e3eebd51ab1d723b624f914e47144e769d48487c900a63"
+    },
+    {
+      "path": "assets/metahuman/w2/cards/Eyebrows_M_Full_cards.png",
+      "bytes": 1709755,
+      "sha256": "a266ca3b0f2139b12b9afdff7d16bb2a8a85e97e51c7b775cddd0eb6e3ba7080"
+    },
+    {
+      "path": "assets/metahuman/w2/cards/Hair_S_Casual.fbx",
+      "bytes": 3699136,
+      "sha256": "04259045afea2645e76af0a4a2b88dbc46736d2d2dfd844075f9971915f7e11f"
+    },
+    {
+      "path": "assets/metahuman/w2/cards/Hair_S_Casual_cards.png",
+      "bytes": 2496924,
+      "sha256": "adabef3b9d919d0857819c1b5654ab637582b340ba86d152fe48d5ef773fbb44"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Docker.png",
+      "bytes": 948559,
+      "sha256": "5a26138803462b23a6f78297cbe758cd75920b2c28b33fa785778e3e64b961c4"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/ExportManifest.json",
+      "bytes": 1080,
+      "sha256": "0307178818554c63f4f909c08ea522ec6da9c25658eec3a1ff47d5d1d174734d"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Body_Basecolor.png",
+      "bytes": 3613421,
+      "sha256": "8e90c0db19396ea97cc8e4baa945c5b3c2f0efe1034f9009015ed4e0a007575f"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Body_Normal.png",
+      "bytes": 7569276,
+      "sha256": "687660fa4eaab7873778a6a32e42bc659137434877b83f6ac2fbe82f3dcbe1f8"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Body_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Eyelashes_Color.png",
+      "bytes": 542118,
+      "sha256": "4f9a3c427794b55f3c2787ab4a832acbb274f1cc5ebec78e191bf664276adebd"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Eyes_Color.png",
+      "bytes": 3874231,
+      "sha256": "55096ea99cf21962f9e6c3561b958a78ec79d538e85cc58bfd73fc74565de647"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Eyes_Normal.png",
+      "bytes": 5745486,
+      "sha256": "6cce7eba8733b613022557833b1eef351669af0e44c043731629213eef1508e5"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Basecolor.png",
+      "bytes": 3118963,
+      "sha256": "1fb3b46c8ab2f33ab5eb6a362a02d7c443e6057a04dd1e924d36e6edc0e93b99"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Basecolor_Animated_CM1.png",
+      "bytes": 4269870,
+      "sha256": "07fbcd5470001ba92aa276c3ecd722c763ed8c7a6cb671b75cfb85e816ec85a4"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Basecolor_Animated_CM2.png",
+      "bytes": 3945662,
+      "sha256": "d616ea5b3d736c08b449a069ab2f915e1e22ae9a242b3e0df43f2d2385b81150"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Basecolor_Animated_CM3.png",
+      "bytes": 3409343,
+      "sha256": "70d621b6b02a96d5b81e477389636b2fb98a00cde4df11159cd24e1ccc34c7cb"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Basecolor_tuned.png",
+      "bytes": 2577319,
+      "sha256": "8c995adf400a1d79683e0313cd714a468fac559d9c6b05a4acab3675f92867f8"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Normal.png",
+      "bytes": 6961901,
+      "sha256": "3ce340b8dcd1321b86152751f306b87d78630a2f4a607e7d4c7f5e531c8ecc6f"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Normal_Animated_WM1.png",
+      "bytes": 7161955,
+      "sha256": "1d6ebbdf70d5e03f31b5c46fdfc94b8e9abc6ad5913e921d783164fc414c77f7"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Normal_Animated_WM2.png",
+      "bytes": 7191938,
+      "sha256": "cd4812a291c6b8a13cabf47423920bf633932541f1bc0774b9b6315fd027386e"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_Normal_Animated_WM3.png",
+      "bytes": 7106214,
+      "sha256": "33c29ad9af05659ab83d52e21dd98f2cc4d96636ddf18e8684147eb885281561"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Head_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Teeth_Color.png",
+      "bytes": 1074524,
+      "sha256": "6519328b7acc2dcc5948ffcabb921485cd5d62a34aeab086f19cdcbad987c9ef"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Maps/Teeth_Normal.png",
+      "bytes": 6640733,
+      "sha256": "4d6c96ee5e695143701a0f298e62bc0ad2e2a3fbd3b86793c315b04be33310a6"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm13_msk_01.tga",
+      "bytes": 7669,
+      "sha256": "2e6cd7276725307a0b44e1481f372fd1b26c30d2a06db8570fabbf2b316f847a"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm1_msk_01.tga",
+      "bytes": 26044,
+      "sha256": "d14a7fda7619bc394ae61b7c2474746ec37852bfa874d077d4a0ff52c59cb5e8"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm1_msk_02.tga",
+      "bytes": 42023,
+      "sha256": "fcfee888c589fc5236c47674cab85abcbcc38391ebd558d3d959d00d06a5da42"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm1_msk_03.tga",
+      "bytes": 80264,
+      "sha256": "27afc81aec9b4f11112b49d83e4d2951ff47c1ebadc466c8144eeb62cd6dba8a"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm1_msk_04.tga",
+      "bytes": 12622,
+      "sha256": "c0dff7a5c3ad91e307d06663d4e986b97ea359da70f8606cfd7305a14a39e593"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm2_msk_01.tga",
+      "bytes": 28835,
+      "sha256": "f193f192007f6ebdd948aabaf5a8a4a72d4bb582a2136699bdeb537d7749352b"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm2_msk_02.tga",
+      "bytes": 76658,
+      "sha256": "0bfe847cc026a5320cac4e0cc1b7a0e8eb3a2e66f045fc144d596573bceaa512"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm2_msk_03.tga",
+      "bytes": 21105,
+      "sha256": "5cbd801fcce1f1607d4cced06f1048b5fa69619c746419e47af3d046237ae854"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm3_msk_01.tga",
+      "bytes": 24465,
+      "sha256": "65e2d7b0ff9100bcbdeeed3bd1f261cc8cbf38e597d8aa0eca38f80fd01e9617"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/Masks/head_wm3_msk_02.tga",
+      "bytes": 47759,
+      "sha256": "6ec806ec176389d619a979f7e220d851a10c2279ef7668b2daea4d01d08b0763"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/body.dna",
+      "bytes": 4491739,
+      "sha256": "ffc9cc5f8a1b9862e23914131ec8d23d3a786b9bfe39c8c52eb1bc170067afb8"
+    },
+    {
+      "path": "assets/metahuman/w2/dcc/Docker/head.dna",
+      "bytes": 11274537,
+      "sha256": "089a87da13ed6313e5fc97bd72f3690266e4dd66bd1505f6077e359b62fb554f"
+    },
+    {
+      "path": "assets/metahuman/w2/face.res",
+      "bytes": 93486153,
+      "sha256": "1c5b4efc29032cdb9362c00442405fbfebbb08cd5047ba7e7be8ab13d75e4b5c"
+    },
+    {
+      "path": "assets/metahuman/w2/face_runtime.res",
+      "bytes": 53871240,
+      "sha256": "ce46eae7f4277d751307fb2d7d8eb0b4e319f33afb79e1344de27cc636fdc564"
+    },
+    {
+      "path": "assets/metahuman/w2/fbx/arkit_baked.fbx",
+      "bytes": 25462384,
+      "sha256": "d91aa19d6f032508903f38081bde45c2537fb52e21a66745eef0b4c9072d1cd7"
+    },
+    {
+      "path": "assets/metahuman/w2/fbx/face.fbx",
+      "bytes": 4184064,
+      "sha256": "8790806f68d64d5034ead739035f75b8b78c1df6d7cde4bbd9f935229c8224dc"
+    },
+    {
+      "path": "assets/metahuman/w2/hair_runtime.res",
+      "bytes": 1037556,
+      "sha256": "8bb444dc301ef644f9d281905edf9dab487bc06960340426e3fc2697e0855e5b"
+    },
+    {
+      "path": "assets/metahuman/w3/cards/Eyebrows_M_Natural.fbx",
+      "bytes": 340928,
+      "sha256": "84dae6dddcbf2a8d789dbae6194d39904001f30e42b374af9eb01f59a69bf720"
+    },
+    {
+      "path": "assets/metahuman/w3/cards/Eyebrows_M_Natural_cards.png",
+      "bytes": 1462029,
+      "sha256": "2ef304799e2838a3491512f13e361237650e32bdd117546885affcff6995adc3"
+    },
+    {
+      "path": "assets/metahuman/w3/cards/Goatee_M_Pointed.fbx",
+      "bytes": 2109440,
+      "sha256": "78eec84f285d479b1dc869916c29fb7206730e2c78ae29019a52fa1f7e707694"
+    },
+    {
+      "path": "assets/metahuman/w3/cards/Goatee_M_Pointed_cards.png",
+      "bytes": 1594151,
+      "sha256": "c0b43e3c062e9e12887b0504f2d2b75f746c29723b93dc0f1bafe7c2c32287ed"
+    },
+    {
+      "path": "assets/metahuman/w3/cards/Hair_S_Messy.fbx",
+      "bytes": 3726208,
+      "sha256": "4cc5b152f196c9fe61de408f16ecd6a8ac94353f4fb02b451d4f03e21fdb2e5d"
+    },
+    {
+      "path": "assets/metahuman/w3/cards/Hair_S_Messy_cards.png",
+      "bytes": 1857337,
+      "sha256": "7e82d20ab69c1cf4e972bccc4e04c12d6bd63f1deaa9781091ead153c4a8b006"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/ExportManifest.json",
+      "bytes": 1080,
+      "sha256": "046cf5741b89cbe8ba23c24fdd15eed8006546c9292f1d590244824499798ec5"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Body_Basecolor.png",
+      "bytes": 2528855,
+      "sha256": "6c17e3df34c1a2a1eddd7f6af2c09d943cc0ba6f9a89ba0d52ebe2db5f28ef67"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Body_Normal.png",
+      "bytes": 7511342,
+      "sha256": "1daf134fd8b7f6b1016e10020c791b96eeecacbf02fc56303ee7084e7f6568a6"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Body_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Eyelashes_Color.png",
+      "bytes": 542118,
+      "sha256": "4f9a3c427794b55f3c2787ab4a832acbb274f1cc5ebec78e191bf664276adebd"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Eyes_Color.png",
+      "bytes": 2269195,
+      "sha256": "3e77f9b4c1ddde1809e897d6f37648af86aacd276ef57ed2102ecfb084a51148"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Eyes_Normal.png",
+      "bytes": 5745486,
+      "sha256": "6cce7eba8733b613022557833b1eef351669af0e44c043731629213eef1508e5"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Basecolor.png",
+      "bytes": 3439750,
+      "sha256": "88468b437f42c8654623714540857576b3b9bad69dfd2e540c5fe9e2a58be4c8"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Basecolor_Animated_CM1.png",
+      "bytes": 4587639,
+      "sha256": "46636f2481076ebacaf678129684a968a165ed96b0f440574002c13abca034d3"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Basecolor_Animated_CM2.png",
+      "bytes": 4589643,
+      "sha256": "9b5d717b310603f6790e3e49468be573985b249cc2c706b07466241bc0ba1a89"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Basecolor_Animated_CM3.png",
+      "bytes": 4096474,
+      "sha256": "eb68f2dc6b7d5005eb580a8767cb472a6893dc277c463f3bc312343402dc124b"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Basecolor_tuned.png",
+      "bytes": 2899294,
+      "sha256": "33269798927679b24fbf3626f193abeab9212beb87f187bfb41166b0dd7bbb4e"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Normal.png",
+      "bytes": 7930674,
+      "sha256": "5b5151447f5fb5ef3494614d72382457edd4287c72ae4a9f981b5c43608dc589"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Normal_Animated_WM1.png",
+      "bytes": 8122514,
+      "sha256": "1717559ac9edecf2e4a906344618ba7ed9f89dcde98e344a7beb1e5b363fc508"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Normal_Animated_WM2.png",
+      "bytes": 8024817,
+      "sha256": "c53b2c3405326e5f34050631f4e4263ec316bdfa90f1b2f3f22179367b630eb7"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_Normal_Animated_WM3.png",
+      "bytes": 7864694,
+      "sha256": "47eca21ea2b455d9d4e0f70d325cb10cc81ccd43974d370a664d9b51dafc6812"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Head_SRMF.png",
+      "bytes": 73381,
+      "sha256": "943844edf49ea97c364764966d80b019f4c9a4741b4aa1fc2bb7e57b8f8c7281"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Teeth_Color.png",
+      "bytes": 1081993,
+      "sha256": "41283c44f4be99c4728af75a2715d29876ea9032dbe9235b9786d9382f28c75e"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Maps/Teeth_Normal.png",
+      "bytes": 6640733,
+      "sha256": "4d6c96ee5e695143701a0f298e62bc0ad2e2a3fbd3b86793c315b04be33310a6"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm13_msk_01.tga",
+      "bytes": 7669,
+      "sha256": "2e6cd7276725307a0b44e1481f372fd1b26c30d2a06db8570fabbf2b316f847a"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm1_msk_01.tga",
+      "bytes": 26044,
+      "sha256": "d14a7fda7619bc394ae61b7c2474746ec37852bfa874d077d4a0ff52c59cb5e8"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm1_msk_02.tga",
+      "bytes": 42023,
+      "sha256": "fcfee888c589fc5236c47674cab85abcbcc38391ebd558d3d959d00d06a5da42"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm1_msk_03.tga",
+      "bytes": 80264,
+      "sha256": "27afc81aec9b4f11112b49d83e4d2951ff47c1ebadc466c8144eeb62cd6dba8a"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm1_msk_04.tga",
+      "bytes": 12622,
+      "sha256": "c0dff7a5c3ad91e307d06663d4e986b97ea359da70f8606cfd7305a14a39e593"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm2_msk_01.tga",
+      "bytes": 28835,
+      "sha256": "f193f192007f6ebdd948aabaf5a8a4a72d4bb582a2136699bdeb537d7749352b"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm2_msk_02.tga",
+      "bytes": 76658,
+      "sha256": "0bfe847cc026a5320cac4e0cc1b7a0e8eb3a2e66f045fc144d596573bceaa512"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm2_msk_03.tga",
+      "bytes": 21105,
+      "sha256": "5cbd801fcce1f1607d4cced06f1048b5fa69619c746419e47af3d046237ae854"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm3_msk_01.tga",
+      "bytes": 24465,
+      "sha256": "65e2d7b0ff9100bcbdeeed3bd1f261cc8cbf38e597d8aa0eca38f80fd01e9617"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Masks/head_wm3_msk_02.tga",
+      "bytes": 47759,
+      "sha256": "6ec806ec176389d619a979f7e220d851a10c2279ef7668b2daea4d01d08b0763"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/Worker.png",
+      "bytes": 959385,
+      "sha256": "baf4dacdd28c1dc6de91bc6650c27ec69df51cb36b1bc3bcc595027505c29248"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/body.dna",
+      "bytes": 4378117,
+      "sha256": "30f14036578a721e3af11ce168466c7fdf6fa4a540c533b4855d58601d30c6cb"
+    },
+    {
+      "path": "assets/metahuman/w3/dcc/Worker/head.dna",
+      "bytes": 11273841,
+      "sha256": "63dc3156885824e12975b193b073e52c6902870249ad5ce62417c5a49c5be1e6"
+    },
+    {
+      "path": "assets/metahuman/w3/face.res",
+      "bytes": 106377618,
+      "sha256": "80cde7210ba6a8122148d3a418529c0591be8bb22931f318966ccab3fff770a8"
+    },
+    {
+      "path": "assets/metahuman/w3/face_runtime.res",
+      "bytes": 61867342,
+      "sha256": "e7ff7e64738073d246e87e4f8fa6c300bf24b05446930ef27df95150103c38a7"
+    },
+    {
+      "path": "assets/metahuman/w3/fbx/arkit_baked.fbx",
+      "bytes": 25460880,
+      "sha256": "f647148e3cef04e6c2d9826c050c242e6b61df5c51e9f719ac45e0d2e55e0f15"
+    },
+    {
+      "path": "assets/metahuman/w3/fbx/face.fbx",
+      "bytes": 4181776,
+      "sha256": "9f2b4453d9564074f7c0f2cc4ae32e33bd93c67e65168b1c6649dc5585ce1f3a"
+    },
+    {
+      "path": "assets/metahuman/w3/hair_runtime.res",
+      "bytes": 1134533,
+      "sha256": "4ad7266f8f86540cc36089f112df22f667cd9421425914e2ce66d0e4aa403699"
+    },
+    {
+      "path": "assets/models/Lantern_01/Lantern_01.bin",
+      "bytes": 864852,
+      "sha256": "cb0c7eaaea361546201ba1c4324581ac7147c221851657b6e23d2f854beabe49"
+    },
+    {
+      "path": "assets/models/Lantern_01/Lantern_01_1k.gltf",
+      "bytes": 4866,
+      "sha256": "d3f8d7a7afec96d55d3b7f20c3e329c909d19d37047902a826bc157f77c27819"
+    },
+    {
+      "path": "assets/models/Lantern_01/textures/Lantern_01_brass_arm_1k.jpg",
+      "bytes": 229054,
+      "sha256": "479e7105b170713373fdcca0c2f7dcce81913990f60cd4cfba1631f80f550191"
+    },
+    {
+      "path": "assets/models/Lantern_01/textures/Lantern_01_brass_diff_1k.jpg",
+      "bytes": 140998,
+      "sha256": "d19d4c9417719a89ad824ce3a142f38f5e58c47b8640edca5eacca66918b608e"
+    },
+    {
+      "path": "assets/models/Lantern_01/textures/Lantern_01_brass_nor_gl_1k.jpg",
+      "bytes": 180646,
+      "sha256": "95f89554c659712c7591a2a3d61178c9c0c0ef2c26e133005f24e2366a10f9b8"
+    },
+    {
+      "path": "assets/models/WoodenTable_01/WoodenTable_01.bin",
+      "bytes": 42064,
+      "sha256": "1083a3442969d27e18e6a7a454bc164407439e3908bf8f17f5fb24d58cd0172e"
+    },
+    {
+      "path": "assets/models/WoodenTable_01/WoodenTable_01_1k.gltf",
+      "bytes": 2688,
+      "sha256": "413804e054055c397b4cfbd0916027097d2a20853b165b533007a46d131e1d17"
+    },
+    {
+      "path": "assets/models/WoodenTable_01/textures/WoodenTable_01_arm_1k.jpg",
+      "bytes": 198099,
+      "sha256": "ad876f814215006d35f74670d4fc14a9f6eab386a9307764521449464a1cd6ef"
+    },
+    {
+      "path": "assets/models/WoodenTable_01/textures/WoodenTable_01_diff_1k.jpg",
+      "bytes": 160147,
+      "sha256": "9535de577ad6b64deb68457af14240dd9b6d82143da0b6d2bf337660ebd855f3"
+    },
+    {
+      "path": "assets/models/WoodenTable_01/textures/WoodenTable_01_nor_gl_1k.jpg",
+      "bytes": 151350,
+      "sha256": "330655534ea1fc7c7387b5d2ba5ca3231711a9fa680b980933a3a9c82cdb1c67"
+    },
+    {
+      "path": "assets/models/cheiridopsis_succulent/cheiridopsis_succulent.bin",
+      "bytes": 2504328,
+      "sha256": "9f6dcd10acd9799d0cfe17edbaf3350f10028f2ecde152aafde86bd95513d347"
+    },
+    {
+      "path": "assets/models/cheiridopsis_succulent/cheiridopsis_succulent_1k.gltf",
+      "bytes": 21966,
+      "sha256": "4db4005db3e8fea6fc7b99cddbd0904fd3f5f5ddceccbabe05b7fa04ede9bcd8"
+    },
+    {
+      "path": "assets/models/cheiridopsis_succulent/textures/cheiridopsis_succulent_arm_1k.jpg",
+      "bytes": 484264,
+      "sha256": "f008b584bec837d7b6472cf682c31e2a3620d180070d61c79f4adb5dbb9a2269"
+    },
+    {
+      "path": "assets/models/cheiridopsis_succulent/textures/cheiridopsis_succulent_diff_1k.jpg",
+      "bytes": 526293,
+      "sha256": "b58531b626a09af4e74e5c9763f5133cf92bed1ade2801936ebc901b54b4f245"
+    },
+    {
+      "path": "assets/models/cheiridopsis_succulent/textures/cheiridopsis_succulent_nor_gl_1k.jpg",
+      "bytes": 724619,
+      "sha256": "aa2167206898b59410af2d7823c77a8b1f5409a659121ff4c7c82978a7b9f2b4"
+    },
+    {
+      "path": "assets/models/dead_quiver_branch_01/dead_quiver_branch_01.bin",
+      "bytes": 363116,
+      "sha256": "d1a9890a4f83d7ac2ff62b98e46380ac48b72dd3290218daccf3cfa6d64ae4c8"
+    },
+    {
+      "path": "assets/models/dead_quiver_branch_01/dead_quiver_branch_01_1k.gltf",
+      "bytes": 2866,
+      "sha256": "120a9bae2f367b414852fce40d28935db0559e66634827d2e7dc045764fd4b47"
+    },
+    {
+      "path": "assets/models/dead_quiver_branch_01/textures/dead_quiver_branch_01_arm_1k.jpg",
+      "bytes": 595028,
+      "sha256": "9fc47d37b740a409fea889edc7f2d7bedac3d970a3a506092e18cfca10d2ed82"
+    },
+    {
+      "path": "assets/models/dead_quiver_branch_01/textures/dead_quiver_branch_01_diff_1k.jpg",
+      "bytes": 720703,
+      "sha256": "2da1b4bdd5ea430d7ad1ba2fb547bf4f18d9def6f711781be89972e004757d2a"
+    },
+    {
+      "path": "assets/models/dead_quiver_branch_01/textures/dead_quiver_branch_01_nor_gl_1k.jpg",
+      "bytes": 1023490,
+      "sha256": "1d6603df36d0dd711d73e0ae2f067cd96f63d5e3ab0681d4a85bcb8df2049388"
+    },
+    {
+      "path": "assets/models/dead_quiver_trunk/dead_quiver_trunk.bin",
+      "bytes": 411388,
+      "sha256": "2f2a74458c071801cde2287970a396d503ffe0ebf4dedc3c5f3b39024186c00a"
+    },
+    {
+      "path": "assets/models/dead_quiver_trunk/dead_quiver_trunk_1k.gltf",
+      "bytes": 2833,
+      "sha256": "c130bce552d608057143e7f131f36e9c4e06a9b780947c85d4e5eb1cacfedbaf"
+    },
+    {
+      "path": "assets/models/dead_quiver_trunk/textures/dead_quiver_trunk_arm_1k.jpg",
+      "bytes": 514214,
+      "sha256": "7aa714956b606c2d4a929d4ab76490db4a45f23a1ec24c66f088867ef363f37a"
+    },
+    {
+      "path": "assets/models/dead_quiver_trunk/textures/dead_quiver_trunk_diff_1k.jpg",
+      "bytes": 768713,
+      "sha256": "53015f7dc3cc9a5ad360439b63c72d90402314201255495684bf6a6499aef7e0"
+    },
+    {
+      "path": "assets/models/dead_quiver_trunk/textures/dead_quiver_trunk_nor_gl_1k.jpg",
+      "bytes": 573241,
+      "sha256": "b3d987eba87112005529664455a82809da2325420021d494832dd8ba860eb62c"
+    },
+    {
+      "path": "assets/models/folding_wooden_stool/folding_wooden_stool.bin",
+      "bytes": 193016,
+      "sha256": "84fcfeea3355ff011b9e821691fca04110705cfddba8b8617db868b4c33864fa"
+    },
+    {
+      "path": "assets/models/folding_wooden_stool/folding_wooden_stool_1k.gltf",
+      "bytes": 2842,
+      "sha256": "c8ae926ce28737ca8b8f2ef928094fe114d7c71ca32e1040bace53337290a819"
+    },
+    {
+      "path": "assets/models/folding_wooden_stool/textures/folding_wooden_stool_arm_1k.jpg",
+      "bytes": 683576,
+      "sha256": "1133c852e5ba6b1b05fe643926847d8a9b710e8ba869d825076c3d94cafa700b"
+    },
+    {
+      "path": "assets/models/folding_wooden_stool/textures/folding_wooden_stool_diff_1k.jpg",
+      "bytes": 661939,
+      "sha256": "e5927deb2ce44e6204cfd39a05960f4811cf752bacb2b687d96e04af12a4d3ad"
+    },
+    {
+      "path": "assets/models/folding_wooden_stool/textures/folding_wooden_stool_nor_gl_1k.jpg",
+      "bytes": 726559,
+      "sha256": "f1c2220760d244a846cf2f0281597f18052b2d96ebb84b5eef473a72c7fd4586"
+    },
+    {
+      "path": "assets/models/metal_jug/metal_jug.bin",
+      "bytes": 144496,
+      "sha256": "ebc6f19187f81cacfd6546cf486474e49bf60548a72bb96cef039545f9016db9"
+    },
+    {
+      "path": "assets/models/metal_jug/metal_jug_1k.gltf",
+      "bytes": 2752,
+      "sha256": "951357b6ec89a0d2b87674930eb832ae33d4b9c95781c8855f330bf7b2947759"
+    },
+    {
+      "path": "assets/models/metal_jug/textures/metal_jug_arm_1k.jpg",
+      "bytes": 565389,
+      "sha256": "d3e085f6292bed3ec645fbffd7de4e2667035a6fd184a4272ace795df77f712f"
+    },
+    {
+      "path": "assets/models/metal_jug/textures/metal_jug_diff_1k.jpg",
+      "bytes": 476536,
+      "sha256": "66586743bdb15719955bc2b71740cc3fb07da96936e25b18afb14a92809c8c31"
+    },
+    {
+      "path": "assets/models/metal_jug/textures/metal_jug_nor_gl_1k.jpg",
+      "bytes": 605048,
+      "sha256": "cbcf2f03640e7671542ce98ddb7ad71c322098da0ba2ccecffb0af3de65691c6"
+    },
+    {
+      "path": "assets/models/modular_wooden_pier/modular_wooden_pier.bin",
+      "bytes": 2651092,
+      "sha256": "6ec10b84aaaa02800b095850fc92cf850632e5becd76698dc6609f40f05e1b60"
+    },
+    {
+      "path": "assets/models/modular_wooden_pier/modular_wooden_pier_1k.gltf",
+      "bytes": 21127,
+      "sha256": "eeea9853deb63e43510f8d9d6af21963c88adab77e17ccac9f9b8d3a7d34a923"
+    },
+    {
+      "path": "assets/models/modular_wooden_pier/textures/modular_wooden_pier_planks_arm_1k.jpg",
+      "bytes": 722511,
+      "sha256": "4c03bcee7d0fb9708be5e5ebc4dd5fd73789f4eb24b6391dff6167f11c3ce95d"
+    },
+    {
+      "path": "assets/models/modular_wooden_pier/textures/modular_wooden_pier_planks_diff_1k.jpg",
+      "bytes": 764066,
+      "sha256": "2670a7eae2a3104e8537e61d90a8d8b169c7eb0f69b51622bec10e9472dc4573"
+    },
+    {
+      "path": "assets/models/modular_wooden_pier/textures/modular_wooden_pier_planks_nor_gl_1k.jpg",
+      "bytes": 1055218,
+      "sha256": "b23d7b0c23c9a41d50b7e1691e183902765aa4c21ac6ca6da678e874c4ddfb04"
+    },
+    {
+      "path": "assets/models/modular_wooden_pier/textures/modular_wooden_pier_poles_arm_1k.jpg",
+      "bytes": 813524,
+      "sha256": "dacaff86f936bef10220aa60843efadae53039f064ad1a6fad735b912f1ba285"
+    },
+    {
+      "path": "assets/models/modular_wooden_pier/textures/modular_wooden_pier_poles_diff_1k.jpg",
+      "bytes": 836152,
+      "sha256": "da9e017b41e052d5e47558bb98e61b577f66e9d44eb2d26dc9b085e317bede9e"
+    },
+    {
+      "path": "assets/models/modular_wooden_pier/textures/modular_wooden_pier_poles_nor_gl_1k.jpg",
+      "bytes": 978238,
+      "sha256": "9b2d7ca04642e249428969fa32189f36fcea8577a282dbccca1ac15d59dce18e"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_02/namaqualand_boulder_02.bin",
+      "bytes": 2297768,
+      "sha256": "0f6daa7ec9b1a92207c0b09b737ff1eec904aebc1c1eada778afa6e5eacd55c0"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_02/namaqualand_boulder_02_1k.gltf",
+      "bytes": 2818,
+      "sha256": "3c41b5946cd5b208673ec481a3969047665688b2fab1de99b57a7b4eedde099b"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_02/textures/namaqualand_boulder_02_arm_1k.jpg",
+      "bytes": 796910,
+      "sha256": "e67643f5de3e2bfdd07fae1137eff0b9d86745a8c60ccac7e64b62e85ae9cee0"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_02/textures/namaqualand_boulder_02_diff_1k.jpg",
+      "bytes": 1010348,
+      "sha256": "e567620fa04906e023e3d3b49860dd32db39b368d72ecfc10ad005945fd4034d"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_02/textures/namaqualand_boulder_02_nor_gl_1k.jpg",
+      "bytes": 1031460,
+      "sha256": "2407a9915ea0cf42b164d42f548618145da892b948327fff67bef6123790a5d7"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_03/namaqualand_boulder_03.bin",
+      "bytes": 1450268,
+      "sha256": "d24151021ed310fe3207f1b5964bff22b583e77d2617427a88b5dcbc0447a475"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_03/namaqualand_boulder_03_1k.gltf",
+      "bytes": 2823,
+      "sha256": "14560936aaad68da0c0fc549b54c67bba4cd573dfe5b07f92835b9ca044a0092"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_03/textures/namaqualand_boulder_03_arm_1k.jpg",
+      "bytes": 607318,
+      "sha256": "604806ac2a67d6ae97d7bdeea2a0c859eac2cc42a08af480abdec70fd0385cf5"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_03/textures/namaqualand_boulder_03_diff_1k.jpg",
+      "bytes": 867015,
+      "sha256": "cd1a44c22932eb18a5989474f60bdccd622a1fdb0854fd69899a32ab8efe3bd4"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_03/textures/namaqualand_boulder_03_nor_gl_1k.jpg",
+      "bytes": 851531,
+      "sha256": "c4c1d34d5fe79fdda70ddf1dc52046f3bb6002576d75c9a4643403c0ecdc55f4"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_04/namaqualand_boulder_04.bin",
+      "bytes": 1319676,
+      "sha256": "99ba28ddc8da9ba24e1a419e69ed05f14c4b483bf06268a8a77495545985318a"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_04/namaqualand_boulder_04_1k.gltf",
+      "bytes": 2818,
+      "sha256": "04c858a3bdb22873efa988633e0c0d9d1468055f34c94d47742f75165a192078"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_04/textures/namaqualand_boulder_04_arm_1k.jpg",
+      "bytes": 600523,
+      "sha256": "b9556284b65a603cee0c282f1a13f1642ac64cd586db14caa065e7322ec95db2"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_04/textures/namaqualand_boulder_04_diff_1k.jpg",
+      "bytes": 886013,
+      "sha256": "1673e031ebcf5015206fec10bec676e55b049705b01fcef6bb2b2fb79e8de54c"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_04/textures/namaqualand_boulder_04_nor_gl_1k.jpg",
+      "bytes": 906782,
+      "sha256": "a7042070d6e369c80d818b7e787b977bf84c1f78b0c83e3ecf690ac2fa17d291"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_05/namaqualand_boulder_05.bin",
+      "bytes": 2015628,
+      "sha256": "a60ade71de8612c873f9112159ed5d93dcba58979007a0915bc10d551a9ed03c"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_05/namaqualand_boulder_05_1k.gltf",
+      "bytes": 2872,
+      "sha256": "f8e5fd8fd981e889d621ba4e53170a52c47cd3053b8748ee7025ed1083f36a5f"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_05/textures/namaqualand_boulder_05_arm_1k.jpg",
+      "bytes": 713844,
+      "sha256": "1466c8467188f54c2fb655b05f9e1d0a9a93a366f3cd45878bcf6905487c5f3e"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_05/textures/namaqualand_boulder_05_diff_1k.jpg",
+      "bytes": 867775,
+      "sha256": "58d1fba55e16a56fe2d6e016ac75bcddfbc3bb2273ca8c9127f1de497c54db2a"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_05/textures/namaqualand_boulder_05_nor_gl_1k.jpg",
+      "bytes": 1099873,
+      "sha256": "027359a8a79febee925cc29af3106cc12bdeed5bc91cb26f1d88f589c77f448d"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_06/namaqualand_boulder_06.bin",
+      "bytes": 2463356,
+      "sha256": "c74e1f84fd9b48ba86420263804da0899d4d2d2f470276be801ef450ac5e08f3"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_06/namaqualand_boulder_06_1k.gltf",
+      "bytes": 2880,
+      "sha256": "4331febbf2e4b20ebdee384522dd5cb9056a22450285ec45cada819dcb6d49db"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_06/textures/namaqualand_boulder_06_arm_1k.jpg",
+      "bytes": 733753,
+      "sha256": "27675c935809c6d8bffefa47135f76303d1c7668392d83ac65845cdbf6a17a4f"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_06/textures/namaqualand_boulder_06_diff_1k.jpg",
+      "bytes": 971983,
+      "sha256": "b052fcaa6b9a32f871e6d3fa106ff7598ffb8d0c7f900365ee8d2893262295d7"
+    },
+    {
+      "path": "assets/models/namaqualand_boulder_06/textures/namaqualand_boulder_06_nor_gl_1k.jpg",
+      "bytes": 1080458,
+      "sha256": "68ef851810c372e879534249c453289112cd3d0cb670d77e9216d9aeb2d5011c"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_01/namaqualand_cliff_01.bin",
+      "bytes": 2179752,
+      "sha256": "401ecb3bcd3cdb655fa971a3db3a460055911fb35a3b18eaaeae0d860358ddda"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_01/namaqualand_cliff_01_1k.gltf",
+      "bytes": 2848,
+      "sha256": "cd225f3d1e088bd358fe5c426963d335eda9d8b78f084c555abf809b32b8cc85"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_01/textures/namaqualand_cliff_01_arm_1k.jpg",
+      "bytes": 683173,
+      "sha256": "42accffb1ad7d9a4faa8caada34427220ed3d90bf65eafcdd1bbed420d8dae2a"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_01/textures/namaqualand_cliff_01_diff_1k.jpg",
+      "bytes": 702723,
+      "sha256": "188303dfc45530c2ed4d73be4b3c4fb3257c5fdbae9bc32a60af3688bf58162d"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_01/textures/namaqualand_cliff_01_nor_gl_1k.jpg",
+      "bytes": 975864,
+      "sha256": "0a7f41c277c963a4300a83fe63adf2f7b74642e6285ea7c7db159b8e9a184a4d"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_02/namaqualand_cliff_02.bin",
+      "bytes": 5697152,
+      "sha256": "da05a038b3a1f3b46cd8cf074d20b8d3e2b2148d30806e1feb0309e941200595"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_02/namaqualand_cliff_02_1k.gltf",
+      "bytes": 2857,
+      "sha256": "025d245c7bbd0dfeb061c95a03a79699b5e39c9b3b04e7f0c8f729d2b99830cf"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_02/textures/namaqualand_cliff_02_arm_1k.jpg",
+      "bytes": 813799,
+      "sha256": "c48be80f40db3c64500b9289c92fd2492e51069270f9e041e540aaa0af207667"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_02/textures/namaqualand_cliff_02_diff_1k.jpg",
+      "bytes": 793208,
+      "sha256": "872afb18d20b90da0fb24946f2fe6b55a09fffae3fe803ae86bb153fcd3aacd7"
+    },
+    {
+      "path": "assets/models/namaqualand_cliff_02/textures/namaqualand_cliff_02_nor_gl_1k.jpg",
+      "bytes": 1071907,
+      "sha256": "bb4ead8fcfea7063d64df2cb08d655498d6730d46ea7381f5a55bf510cb10f74"
+    },
+    {
+      "path": "assets/models/namaqualand_rocks_01/namaqualand_rocks_01.bin",
+      "bytes": 1952600,
+      "sha256": "3369a32902e3c59ac92475f5ed08a64b3a993322e0f8649ddda462bdbe4a0cab"
+    },
+    {
+      "path": "assets/models/namaqualand_rocks_01/namaqualand_rocks_01_1k.gltf",
+      "bytes": 7463,
+      "sha256": "b13a569b72c9f2131d4a27e7b7861d8bd207f6caf3552998fd39f6c0cc69feb2"
+    },
+    {
+      "path": "assets/models/namaqualand_rocks_01/textures/namaqualand_rocks_01_arm_1k.jpg",
+      "bytes": 802099,
+      "sha256": "4d9428905302184548cb1033d5543351d60fed4d07a446676d273c144d687895"
+    },
+    {
+      "path": "assets/models/namaqualand_rocks_01/textures/namaqualand_rocks_01_diff_1k.jpg",
+      "bytes": 868888,
+      "sha256": "56826f8bd1e5a78065ecb88f0c0b207d4636224433992b9639a0e8977fbcf65b"
+    },
+    {
+      "path": "assets/models/namaqualand_rocks_01/textures/namaqualand_rocks_01_nor_gl_1k.jpg",
+      "bytes": 1171905,
+      "sha256": "d3d7d72b93b5364f1ab60dc1508147046f6150ae54add573f0076a3b4a5b6a76"
+    },
+    {
+      "path": "assets/models/namaqualand_stones_01/namaqualand_stones_01.bin",
+      "bytes": 1599304,
+      "sha256": "435e06e2dbe6f9d1a7eceffb2f95abd24f330714bcc9cc7502519ac592881e77"
+    },
+    {
+      "path": "assets/models/namaqualand_stones_01/namaqualand_stones_01_1k.gltf",
+      "bytes": 8681,
+      "sha256": "680f5de5895379682d5c08b4e768c91b8225ffc88ddbb979c052df4b452889cd"
+    },
+    {
+      "path": "assets/models/namaqualand_stones_01/textures/namaqualand_stones_01_arm_1k.jpg",
+      "bytes": 694449,
+      "sha256": "03fe5cc74dd04f81ba52dc0b0be236bd825d9f811b20c0622ec71296e33ffca7"
+    },
+    {
+      "path": "assets/models/namaqualand_stones_01/textures/namaqualand_stones_01_diff_1k.jpg",
+      "bytes": 761118,
+      "sha256": "d7e5de69810c991fd71df0edd0d2c40408b906ab72a7263ca02ea8118d75ce74"
+    },
+    {
+      "path": "assets/models/namaqualand_stones_01/textures/namaqualand_stones_01_nor_gl_1k.jpg",
+      "bytes": 1091306,
+      "sha256": "94dd39818d510b6db680866eec82ffb1afafb4058c521b2722e906042576f842"
+    },
+    {
+      "path": "assets/models/oil_tin/oil_tin.bin",
+      "bytes": 73676,
+      "sha256": "451a4e86538771566c7f049fbcd5662952d53b2960c3a312542adcd012b95082"
+    },
+    {
+      "path": "assets/models/oil_tin/oil_tin_1k.gltf",
+      "bytes": 4273,
+      "sha256": "abf6f4bae28bfdc8834e428b2d422b95b52aa532e38ee835d98e37bdaee7e69a"
+    },
+    {
+      "path": "assets/models/oil_tin/textures/oil_tin_arm_1k.jpg",
+      "bytes": 650313,
+      "sha256": "d1877a3a060addbbe0a1390c2ccbff1f5f3fa7358115f88c3bd9bdf48782066b"
+    },
+    {
+      "path": "assets/models/oil_tin/textures/oil_tin_diff_1k.jpg",
+      "bytes": 615722,
+      "sha256": "6ceb66c99081fb1b5528176b2ee57423b951b0a7c9f4624c85f144715e9b6fb5"
+    },
+    {
+      "path": "assets/models/oil_tin/textures/oil_tin_nor_gl_1k.jpg",
+      "bytes": 744753,
+      "sha256": "6002933496c5f9cab97f24daa6a1b743f8b052f98ae45135fc052bbdd35b0d19"
+    },
+    {
+      "path": "assets/models/old_military_crate/old_military_crate.bin",
+      "bytes": 329004,
+      "sha256": "80eb5ad690aaa6f4f401df0f8e323666bf8f3f9943c7cb703eb37002f5084ce1"
+    },
+    {
+      "path": "assets/models/old_military_crate/old_military_crate_1k.gltf",
+      "bytes": 10126,
+      "sha256": "ef4b69dca61542c4d724c4807233161129150220695742b5137ed65d8d2e1f24"
+    },
+    {
+      "path": "assets/models/old_military_crate/textures/old_military_crate_arm_1k.jpg",
+      "bytes": 704105,
+      "sha256": "7b3a94f18f15783d9940fe4bd25316e8daffd0bdcbdfbe3e234b3cbb636bf5da"
+    },
+    {
+      "path": "assets/models/old_military_crate/textures/old_military_crate_diff_1k.jpg",
+      "bytes": 709506,
+      "sha256": "9e74a72787364fee09a450e442db97a687d237051e98f8ed709af516434e895d"
+    },
+    {
+      "path": "assets/models/old_military_crate/textures/old_military_crate_nor_gl_1k.jpg",
+      "bytes": 742682,
+      "sha256": "88935171626be79c4a44d0c52a33bc8d88b7b232ae48157d639a9ada0ab6e92b"
+    },
+    {
+      "path": "assets/models/othonna_cerarioides/othonna_cerarioides.bin",
+      "bytes": 5552964,
+      "sha256": "7bb550540f0a6733eb30576fd798f57940d4854183013ca3ef29815a7de7aa8a"
+    },
+    {
+      "path": "assets/models/othonna_cerarioides/othonna_cerarioides_1k.gltf",
+      "bytes": 21758,
+      "sha256": "cbbe57f895038c490f2b73d3c068a478f74c6e74d19c8d21ae96cb78567e5a56"
+    },
+    {
+      "path": "assets/models/othonna_cerarioides/textures/othonna_cerarioides_arm_1k.jpg",
+      "bytes": 718041,
+      "sha256": "089664c80ea5466630757487c0a14e27571775e4337cb28b6feab15a93710011"
+    },
+    {
+      "path": "assets/models/othonna_cerarioides/textures/othonna_cerarioides_diff_1k.jpg",
+      "bytes": 641517,
+      "sha256": "0c120c71434ad4fef576a20ad72f8cc93ba9b903302f1c253f22183ec1a270c4"
+    },
+    {
+      "path": "assets/models/othonna_cerarioides/textures/othonna_cerarioides_nor_gl_1k.jpg",
+      "bytes": 945491,
+      "sha256": "228e3ca2422ddbaa9c5685bad13428122b8b99c0de13b61648bba3d222818dcb"
+    },
+    {
+      "path": "assets/models/wicker_basket_02/textures/wicker_basket_02_arm_1k.jpg",
+      "bytes": 718943,
+      "sha256": "641013be798757f4bf2c82cf335b80db2b6d2b52f8fbf0b1f1e2e22196bc60ee"
+    },
+    {
+      "path": "assets/models/wicker_basket_02/textures/wicker_basket_02_diff_1k.jpg",
+      "bytes": 867277,
+      "sha256": "c03525c27579160bcd71054aa17796570a074ff4cdd560bfed3fb9770c9ba975"
+    },
+    {
+      "path": "assets/models/wicker_basket_02/textures/wicker_basket_02_nor_gl_1k.jpg",
+      "bytes": 1041220,
+      "sha256": "d3de9d9ec34955ed866a819763eb323a0dee571f55b02f5b4c44b0fc34cf2376"
+    },
+    {
+      "path": "assets/models/wicker_basket_02/wicker_basket_02.bin",
+      "bytes": 432572,
+      "sha256": "bd92d61a377879fa28c2bdb18fd0b0a42c42c7333c04e324f346b68689655fdb"
+    },
+    {
+      "path": "assets/models/wicker_basket_02/wicker_basket_02_1k.gltf",
+      "bytes": 4497,
+      "sha256": "78c7a3bdd7025eb092b3ac744e9d83e9a75fbb242696b5dce87ec215af617768"
+    },
+    {
+      "path": "assets/sound/cicadas.ogg",
+      "bytes": 616289,
+      "sha256": "e5eb2a89a6c86c02521faf8d1a8594277731b0f2d6ad863ec15ee4a67df65044"
+    },
+    {
+      "path": "assets/sound/crank.ogg",
+      "bytes": 365975,
+      "sha256": "301ef58f33b44edf916c2d4da8f675ad7b2129808c478a2657693f4f96f71c77"
+    },
+    {
+      "path": "assets/sound/harbour.ogg",
+      "bytes": 1337826,
+      "sha256": "b29b8c4f2e0b655c7d975e607603eb7195b890012055e516d41c1ea8b22d2ff8"
+    },
+    {
+      "path": "assets/sound/machine_hum.ogg",
+      "bytes": 211776,
+      "sha256": "a6c059c85db14200b2ad1378cfa072ba6c4a015db4dbe2962e448dbd8bcadde1"
+    },
+    {
+      "path": "assets/sound/machine_tick.ogg",
+      "bytes": 381185,
+      "sha256": "330fc8da1398e8feee82113950e52804eeb042929ea43e7d07b4c32ebe4d53ba"
+    },
+    {
+      "path": "assets/sound/night.ogg",
+      "bytes": 1485130,
+      "sha256": "194af6f4e04ce21399b17d4a2ddb3761626c66a6db93e9dbfb182060805055da"
+    },
+    {
+      "path": "assets/sound/step_sand_0.ogg",
+      "bytes": 8852,
+      "sha256": "52365f9630454655b56ba472f79595e7fcba2e6a547e4895d5e8843194c6b969"
+    },
+    {
+      "path": "assets/sound/step_sand_1.ogg",
+      "bytes": 8651,
+      "sha256": "eaa13b0e58b394485f4e2e2d3918d7e168347f5157a1ee42713fb9ab31506e87"
+    },
+    {
+      "path": "assets/sound/step_sand_2.ogg",
+      "bytes": 7492,
+      "sha256": "689575b4ef0e83f03abc0880966cea8b36bf275bfdc458726860f95c9423d981"
+    },
+    {
+      "path": "assets/sound/step_sand_3.ogg",
+      "bytes": 8621,
+      "sha256": "81f380a3270099b473847373f287e7e3e5707e55d43d565bb69934299242a3bc"
+    },
+    {
+      "path": "assets/sound/step_sand_4.ogg",
+      "bytes": 7881,
+      "sha256": "48776af96ca75341de03f4dedb7c93dc3bd0917c2c24342240db3cecaaf6d241"
+    },
+    {
+      "path": "assets/sound/step_sand_5.ogg",
+      "bytes": 7973,
+      "sha256": "e975edb5255a330298cc5203bdf47875a8a2ff60b862a87a7398aa5bffe441f4"
+    },
+    {
+      "path": "assets/sound/step_wood_0.ogg",
+      "bytes": 5130,
+      "sha256": "392762f258d3ea328be5487d02ee3c0521fe12d5ba8b4619710a6171c7fe949f"
+    },
+    {
+      "path": "assets/sound/step_wood_1.ogg",
+      "bytes": 4979,
+      "sha256": "3ec817432bf1fb448c1639b3a7936c0d212d97775213d2d7bd64eda4603a0c2c"
+    },
+    {
+      "path": "assets/sound/step_wood_2.ogg",
+      "bytes": 4899,
+      "sha256": "6f8daa240272530ed1e69980ac2e70c819216ff4bde47ae88dcb08faa26a3457"
+    },
+    {
+      "path": "assets/sound/step_wood_3.ogg",
+      "bytes": 5178,
+      "sha256": "60120011aff6131548b823f8d37fdad4b37bf26a481d310153580df246ac4869"
+    },
+    {
+      "path": "assets/sound/step_wood_4.ogg",
+      "bytes": 4897,
+      "sha256": "1379d13ff1ea3f6668ab138808595d2fdeeff96ec95f0932efca7f10848d4477"
+    },
+    {
+      "path": "assets/sound/wind.ogg",
+      "bytes": 550289,
+      "sha256": "dba31e7c23f2985a2ce61f666e9299c433413fdd3d6e8f77f35814b4886771d2"
+    },
+    {
+      "path": "assets/sound/wind_gust.ogg",
+      "bytes": 208881,
+      "sha256": "fe1c65dd75427aad732691f87addea8b735bd5908e1ad1038c9e80caca40936d"
+    },
+    {
+      "path": "assets/tex/aerial_sand_diff.jpg",
+      "bytes": 490916,
+      "sha256": "d5195c44aec087d2a30d3ca3a3fa3458a1898986e0572e9a8043f8245598557a"
+    },
+    {
+      "path": "assets/tex/aerial_sand_nor.jpg",
+      "bytes": 665488,
+      "sha256": "cba74d670a681dfcdd72db72afbcb9879c7ec9f5854adae24cac8da2c432ad99"
+    },
+    {
+      "path": "assets/tex/aerial_sand_rough.jpg",
+      "bytes": 205159,
+      "sha256": "7cccecb1d8d35a5404e1006688e3bd2b6675abe3c95ff26312a872a41d792897"
+    },
+    {
+      "path": "assets/tex/clay_roof_tiles_02_diff.jpg",
+      "bytes": 903929,
+      "sha256": "227a062b38b170e02c27eaa513dae45dc8bc893a62cbd8d0c08e2c32b381fc25"
+    },
+    {
+      "path": "assets/tex/clay_roof_tiles_02_nor.jpg",
+      "bytes": 990101,
+      "sha256": "1548d3ebce335a4590d9e421556c4189a7b63852c793a568c71b9e533f8b62d5"
+    },
+    {
+      "path": "assets/tex/clay_roof_tiles_02_rough.jpg",
+      "bytes": 341520,
+      "sha256": "6d7596c4f3644ac50237381aeadf58f9b68a6dddeb66b6eef4f64462dcbbf82f"
+    },
+    {
+      "path": "assets/tex/damaged_plaster_diff.jpg",
+      "bytes": 850524,
+      "sha256": "391649dbb391c978b0d95cdd2351617fe3b7a577e432b94171208e576c9b2c63"
+    },
+    {
+      "path": "assets/tex/damaged_plaster_nor.jpg",
+      "bytes": 959148,
+      "sha256": "9d2e4c261211c951fc424fe695483596e821f86b13d1d05485551ef0240d6b67"
+    },
+    {
+      "path": "assets/tex/damaged_plaster_rough.jpg",
+      "bytes": 421151,
+      "sha256": "595b9cc69e163687c27681f73fae4a34f5f82ecd70a1ce3867fc8026a0db76cb"
+    },
+    {
+      "path": "assets/tex/rocky_terrain_02_diff.jpg",
+      "bytes": 843188,
+      "sha256": "d570c10b1d5302f4fde9e0e94f4cbab0d5e112fc3fe2b3b91c38a98bd3ddaf4b"
+    },
+    {
+      "path": "assets/tex/rocky_terrain_02_nor.jpg",
+      "bytes": 993692,
+      "sha256": "f4f9d9671c660f4e509e96d5da3091887dfd557e1353e313fa2d1dc789499ffd"
+    },
+    {
+      "path": "assets/tex/rocky_terrain_02_rough.jpg",
+      "bytes": 437094,
+      "sha256": "8652ee05de206888eb77f84df7c8080f6ffef27afadb7917127726570b66c45d"
+    },
+    {
+      "path": "assets/tex/weathered_planks_diff.jpg",
+      "bytes": 599581,
+      "sha256": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349"
+    },
+    {
+      "path": "assets/tex/weathered_planks_nor.jpg",
+      "bytes": 681552,
+      "sha256": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25"
+    },
+    {
+      "path": "assets/tex/weathered_planks_rough.jpg",
+      "bytes": 218802,
+      "sha256": "a017728183597417a350d1846a5a46db9702ee6d472a21c5da2f23015d606aa3"
+    },
+    {
+      "path": "assets/tex/white_plaster_02_diff.jpg",
+      "bytes": 527219,
+      "sha256": "a1ebbe091bd1ae93d2abd5de8d69f9003a8d0ee6532bcf9a87c2492c97051f23"
+    },
+    {
+      "path": "assets/tex/white_plaster_02_nor.jpg",
+      "bytes": 652310,
+      "sha256": "eb572ca3630d5bfde72e2601b1f02412da23ca005cd19384dced8690be4cb783"
+    },
+    {
+      "path": "assets/tex/white_plaster_02_rough.jpg",
+      "bytes": 295900,
+      "sha256": "4ff1fe957cd161b07f721fe6c28a9459c8c2e8ec65627a26c16e483a07c80d85"
+    },
+    {
+      "path": "assets/voice/index.json",
+      "bytes": 7989,
+      "sha256": "f810cf4468dca59a82cfc36e5c91b9c9b25eadeeb82a0001752958e124510417"
+    },
+    {
+      "path": "assets/voice/o00.mp3",
+      "bytes": 119276,
+      "sha256": "a1a32d6f7a73ea79cd13b5e773b1d252c3392d200adc83d9a9cdcf048d00f737"
+    },
+    {
+      "path": "assets/voice/o01.mp3",
+      "bytes": 65132,
+      "sha256": "ca4882cd29b50a80c900b3a62d665bafee5c03963c1c5d38f3ecddf7ad074439"
+    },
+    {
+      "path": "assets/voice/o02.mp3",
+      "bytes": 106604,
+      "sha256": "2931ae08149b5095142fa80bde862cde34b75cb7ade7792ec473a932e163c854"
+    },
+    {
+      "path": "assets/voice/o03.mp3",
+      "bytes": 51308,
+      "sha256": "a46e4d665477ca0ba3adec6afbc3544541507104aeb099a55ec52c39594f0112"
+    },
+    {
+      "path": "assets/voice/o04.mp3",
+      "bytes": 35468,
+      "sha256": "6ae4fb32bd6d989b2ba6194360d6b1573310cb32319daaa5d27dd5c228e91d5f"
+    },
+    {
+      "path": "assets/voice/o05.mp3",
+      "bytes": 158732,
+      "sha256": "8a49d835d7ec30a18936c1167e3f52516122765c08881c1fb645e614e95ea743"
+    },
+    {
+      "path": "assets/voice/o06.mp3",
+      "bytes": 94508,
+      "sha256": "815e6f8c561b5477e29479a312831d35c111b57f78e9b263a7e9983845068f43"
+    },
+    {
+      "path": "assets/voice/o07.mp3",
+      "bytes": 123644,
+      "sha256": "384090cc1f9d999a6dbe1161d0a9afb3cf0d6e8fe14ef37f5dc7ac1f99f425c4"
+    },
+    {
+      "path": "assets/voice/o08.mp3",
+      "bytes": 117548,
+      "sha256": "d531beca785b58d5c2cb542959ed9c90dd664da56ab4c73e16dbc3632f3a1f16"
+    },
+    {
+      "path": "assets/voice/o09.mp3",
+      "bytes": 58508,
+      "sha256": "333ee188679af9ca4b6f62787fa0ef9f0af77f15e1f6265828863297fb3a963a"
+    },
+    {
+      "path": "assets/voice/o10.mp3",
+      "bytes": 53324,
+      "sha256": "276ee24c1024c13fdf027d46b9191833b23cb51e9894d215ff46bc9ba42e5823"
+    },
+    {
+      "path": "assets/voice/o11.mp3",
+      "bytes": 125036,
+      "sha256": "0daa5b1ba82b0dfd7da7303f6e7fe37e6526702d77d66d91de771f86e08c4f6a"
+    },
+    {
+      "path": "assets/voice/o12.mp3",
+      "bytes": 129644,
+      "sha256": "569026634638c0c642c47220ab20c50bd988ba4fbaf2e72bbda0c1cd23f40db4"
+    },
+    {
+      "path": "assets/voice/o13.mp3",
+      "bytes": 76364,
+      "sha256": "c43d3300c5fb68483a915900097073c366605cc4194385ab06d5af1260992051"
+    },
+    {
+      "path": "assets/voice/o14.mp3",
+      "bytes": 40076,
+      "sha256": "7637e53e701ae386f4c2711cd2fe1de3c6d3bf7cbaab3bd95c419a98413f5165"
+    },
+    {
+      "path": "assets/voice/o15.mp3",
+      "bytes": 125900,
+      "sha256": "87a8813ce1c4df252a736fbe7f7a01c6d57ae51af82c5ef59fd2527ac226f7b9"
+    },
+    {
+      "path": "assets/voice/o16.mp3",
+      "bytes": 50156,
+      "sha256": "de1d83fb17fd1f1a03ba232b08682085f51044bffd350366dc90f174b4638dba"
+    },
+    {
+      "path": "assets/voice/o17.mp3",
+      "bytes": 81260,
+      "sha256": "02cfc1e362243e4f81d4cfc9638bc59eb6fa6feb52536ee37bd18d0e43882a96"
+    },
+    {
+      "path": "assets/voice/o18.mp3",
+      "bytes": 121292,
+      "sha256": "f1fcd10c2c559940966d7391262ce4128dba817fe415eaa5e0972a8e25889b98"
+    },
+    {
+      "path": "assets/voice/o19.mp3",
+      "bytes": 150668,
+      "sha256": "0db1b9a7eb73889b4d27a8f6a352916dfa55478fc00e6cd42a9ddcb95ac60fc3"
+    },
+    {
+      "path": "assets/voice/o20.mp3",
+      "bytes": 137420,
+      "sha256": "598f3c136c16dc04c4286c346fdd5a0fd9eb372f4f8ef5cb3b44d472798dcd94"
+    },
+    {
+      "path": "assets/voice/o21.mp3",
+      "bytes": 130796,
+      "sha256": "11bb249f5c05a3a8e622523053c62faa8121801456b4ca52bd5b3f2ce722ebe0"
+    },
+    {
+      "path": "assets/voice/o22.mp3",
+      "bytes": 42956,
+      "sha256": "68ac27bccaefcd3d4ce007cba4fecb7521e6d11d1f31e4216c28dd56e07390a4"
+    },
+    {
+      "path": "assets/voice/o23.mp3",
+      "bytes": 105740,
+      "sha256": "936e19ad5b7b98081d934e7bd63b90140a6a814830a0b5f83503f6ee543d9971"
+    },
+    {
+      "path": "assets/voice/o24.mp3",
+      "bytes": 126188,
+      "sha256": "224ea26f8116d13bee4a40df34a0e05c205af3d652e000e3c16bda7e71793711"
+    },
+    {
+      "path": "assets/voice/o25.mp3",
+      "bytes": 109772,
+      "sha256": "00f18805bcb6d8b56db7a616b06dddd10b9b9096b74a4076e601821bcda17ac5"
+    },
+    {
+      "path": "assets/voice/o26.mp3",
+      "bytes": 55628,
+      "sha256": "6dae0c58be18eb4edd9355e2dde4ca4a5350b165f620b65202de7b0bf8142e85"
+    },
+    {
+      "path": "assets/voice/o27.mp3",
+      "bytes": 26540,
+      "sha256": "292be5e1ca9bc32051e12faf439c72eb4cb0c94e735b834735129ebca3a64d87"
+    },
+    {
+      "path": "assets/voice/o28.mp3",
+      "bytes": 31436,
+      "sha256": "c4930bc63f8ac84b27520d9ca0ac5cee87a1544e7c60e01b4f0b28b0b2c2003b"
+    },
+    {
+      "path": "assets/voice/o29.mp3",
+      "bytes": 42956,
+      "sha256": "90e9e281441aafba5e11602ee3aafc25f73b02de0f04d99fe8a2db019df9df00"
+    },
+    {
+      "path": "assets/voice/o30.mp3",
+      "bytes": 33452,
+      "sha256": "6f0deb7c44715f09162d8bd968b4b7cae038cc692f19886dccc2d0c6166bd668"
+    },
+    {
+      "path": "assets/voice/o31.mp3",
+      "bytes": 50444,
+      "sha256": "57b163238b812de84fc291b1605ce3c774882f6660d07131810d13502331f6cc"
+    },
+    {
+      "path": "assets/voice/o32.mp3",
+      "bytes": 28556,
+      "sha256": "ad3f749e9a1f51f7526cd7d6962889088e9328c6a64e2c318cb95b3548161148"
+    },
+    {
+      "path": "assets/voice/o33.mp3",
+      "bytes": 45548,
+      "sha256": "f48f94d1d705114d7acf72682bc098294ad3083dbf784ac26dbc4471125b96b3"
+    },
+    {
+      "path": "assets/voice/o34.mp3",
+      "bytes": 52172,
+      "sha256": "ef2898e45a710a9b9a15e3b76cceae9ff2d75ec94be9180c8f6b3e7aa033fdd6"
+    },
+    {
+      "path": "assets/voice/o35.mp3",
+      "bytes": 99116,
+      "sha256": "6c4227dbec2c452fa3d0e9f010c5170c5c92cc62a2eaaf385e7be0370121656f"
+    },
+    {
+      "path": "assets/voice/o36.mp3",
+      "bytes": 82124,
+      "sha256": "df37a26c3d7c69232806a9e40dc47baa97d604a74b3b9841553d35036b1c29e5"
+    },
+    {
+      "path": "assets/voice/o37.mp3",
+      "bytes": 113516,
+      "sha256": "cf841e25c02683a2d9cc27f3d20931967534f192aa3f9ec01dc879b3af83e6b5"
+    },
+    {
+      "path": "assets/voice/o38.mp3",
+      "bytes": 79244,
+      "sha256": "b3dd849d017ce92c7f36cf4e0e1a3afb74044f94d1d4fbb37cde80c40465bc8e"
+    },
+    {
+      "path": "assets/voice/o39.mp3",
+      "bytes": 37772,
+      "sha256": "7de99ee2db2e6db34b9d24c05aedb9d126be94eefe207fad09877f52389889cf"
+    },
+    {
+      "path": "assets/voice/o40.mp3",
+      "bytes": 68300,
+      "sha256": "a2cf39b548eab01ab8433ec98df35c5dd499e84df14d6ac017ab90c1a59b60b8"
+    },
+    {
+      "path": "assets/voice/o41.mp3",
+      "bytes": 83276,
+      "sha256": "b5c105949109bd84493802454aff4f1b2a6c69d634ebde63cf2529788bd0bb36"
+    },
+    {
+      "path": "assets/voice/o42.mp3",
+      "bytes": 47276,
+      "sha256": "6f1816b122e3a2b330d37581d1e2d765ae4df86ba72e312a30a1eeca50417377"
+    },
+    {
+      "path": "assets/voice/o43.mp3",
+      "bytes": 46412,
+      "sha256": "c6ac5c5f7869876b0ca1e928d11682f8fd0750ad531c7adb6fb2843afa8b44d8"
+    },
+    {
+      "path": "assets/voice/o44.mp3",
+      "bytes": 78092,
+      "sha256": "6a5c9d383da9101d3c1f67e99b4d70644cfaf3ab39dc26cf42966bce8d993f45"
+    },
+    {
+      "path": "assets/voice/o45.mp3",
+      "bytes": 93644,
+      "sha256": "493105f3e5d2edfb8f3128fa28c662587454b7f3915c49b904ba60e71f6de9be"
+    },
+    {
+      "path": "assets/voice/o46.mp3",
+      "bytes": 56492,
+      "sha256": "7a780e327a11a5a98401ad67cfc4637ba8f9a5abfd582de8c7ddf1ee8c10e806"
+    },
+    {
+      "path": "assets/voice/o47.mp3",
+      "bytes": 53612,
+      "sha256": "0d42cdcd2101efd1da230d1f0690d1f9af3f1edf9ae101c4cbacab5b48ec8dbb"
+    },
+    {
+      "path": "assets/voice/o48.mp3",
+      "bytes": 58220,
+      "sha256": "df00e2fb3c6c7825070f4bcc7b8921bc52414de0d736d2b25b4d1e240e3aa7c2"
+    },
+    {
+      "path": "assets/voice/o49.mp3",
+      "bytes": 55052,
+      "sha256": "cd55701936bd2e698a16a7b2b7f1b52cef87460a715f97d6c8e9e3c06cf38994"
+    },
+    {
+      "path": "assets/voice/o51.mp3",
+      "bytes": 21068,
+      "sha256": "351c99f9c50b4bbe009fbaf0410511b2838204f057f77a806804a2623ff74bac"
+    },
+    {
+      "path": "assets/voice/o52.mp3",
+      "bytes": 35756,
+      "sha256": "4c5ac66917d2d08e8c8b971bea5f06979192f5bd333965cfcd3a7794a99987e2"
+    },
+    {
+      "path": "assets/voice/o53.mp3",
+      "bytes": 15308,
+      "sha256": "b6bcb4c37e853cf1fe965674a2c62062cb3113d2fd17e556d480c34d35c52ea3"
+    },
+    {
+      "path": "assets/voice/o54.mp3",
+      "bytes": 34316,
+      "sha256": "9cfa3af8226360251abbc361dbce0d4d1228416c05a36e7fc7ec32cf24a95097"
+    },
+    {
+      "path": "assets/voice/o55.mp3",
+      "bytes": 24236,
+      "sha256": "79530bab3529aea14afec033dcdea292a8a784ed3086cc1c52471a5a94e0eaee"
+    },
+    {
+      "path": "assets/voice/o56.mp3",
+      "bytes": 74636,
+      "sha256": "b1d9c805f5dcabb6782519be05813b778000495647b654155efbc63f894043ce"
+    },
+    {
+      "path": "assets/voice/o57.mp3",
+      "bytes": 37484,
+      "sha256": "360bd2699f0980d8ebdd3f930adcbe47703a99a25d3ee92c0cd2b6c2b0259701"
+    },
+    {
+      "path": "assets/voice/o58.mp3",
+      "bytes": 87596,
+      "sha256": "58cd43bb79a66fb601b333071d989929f69f02a7db3cd140d139d50650976d0e"
+    },
+    {
+      "path": "assets/voice/o59.mp3",
+      "bytes": 46700,
+      "sha256": "6908dde125cba1ca11ec11cb64f29dc59ce24792e19a11ea5a9496f6db15dc42"
+    },
+    {
+      "path": "assets/voice/o60.mp3",
+      "bytes": 59372,
+      "sha256": "71f88e2343661d8c7cadf904702ad2659725649427d777e8b166ce298e5dcd81"
+    },
+    {
+      "path": "assets/voice/o61.mp3",
+      "bytes": 53612,
+      "sha256": "d84190e3c4a3eedc5eadc64458eb6e8ec1687670879b0e3b591476d8783840d4"
+    },
+    {
+      "path": "assets/voice/o62.mp3",
+      "bytes": 59372,
+      "sha256": "9e28f8a568a8348ef6ac83d5c1ad6179898176eb4370c0e4bc053803ac109acc"
+    },
+    {
+      "path": "assets/voice/o63.mp3",
+      "bytes": 56204,
+      "sha256": "7ba8a5e118cfce1c74e3e5c4a6483e21e35b0c81e0178ac0d7079878e1ea18aa"
+    },
+    {
+      "path": "assets/voice/o64.mp3",
+      "bytes": 27404,
+      "sha256": "8462325630edd800510dade47fc8bffc694a07e5be31667299ce9b83121c7518"
+    },
+    {
+      "path": "assets/voice/o65.mp3",
+      "bytes": 51308,
+      "sha256": "accd3ed433367f67b2bc74178fcd166085cb229f83d6b03a44c48f77e6f79349"
+    },
+    {
+      "path": "assets/voice/o66.mp3",
+      "bytes": 36908,
+      "sha256": "966e170d92815b43e2387d9e79a5d15be52e6d42a6083431d029dbac05c92975"
+    },
+    {
+      "path": "assets/voice/o67.mp3",
+      "bytes": 106604,
+      "sha256": "cf4f0ea55c672c1afdd4eca1278818737cd6e78b0299f02f2c3eea3bf7c4b96b"
+    },
+    {
+      "path": "assets/voice/o68.mp3",
+      "bytes": 42092,
+      "sha256": "bba4f3bb143fc9d0634a1170b43c88b7ead0e4eec4074410bbed0682d6e88e64"
+    },
+    {
+      "path": "assets/voice/o69.mp3",
+      "bytes": 79244,
+      "sha256": "b5075ad71266c710cc01a6e01f14f508bfaa349a26ce1d026709b9f600b127cd"
+    },
+    {
+      "path": "assets/voice/o70.mp3",
+      "bytes": 49004,
+      "sha256": "88dd02b9e42a4df8f79539a9ed4d91db09b442b71d8850adf8b0f117ee1ea879"
+    },
+    {
+      "path": "assets/voice/o71.mp3",
+      "bytes": 91052,
+      "sha256": "c98c950f76f3c5ae0687992cc37fb7edd2ae125bcfc6f4d2dfc2e9597ab2cb7b"
+    },
+    {
+      "path": "assets/voice/o72.mp3",
+      "bytes": 68012,
+      "sha256": "b8838de94c613e33cc9abf0340817cac9f4696d9a519e6403ef70027d16e0818"
+    },
+    {
+      "path": "assets/voice/o73.mp3",
+      "bytes": 113804,
+      "sha256": "80dccdd2ad14e562eba59df51e16c2811596b44e6c67b45daf29e7cef44b1749"
+    },
+    {
+      "path": "assets/voice/o74.mp3",
+      "bytes": 127340,
+      "sha256": "bf548020e5d7e4185786da7adc078b35595e1a11fc84c866c65cef274a717bb6"
+    },
+    {
+      "path": "assets/voice/o75.mp3",
+      "bytes": 85292,
+      "sha256": "ad38b64c5f909066b7eb5af70550313e2d53db900f88853ab8f1b7cb357db7b1"
+    },
+    {
+      "path": "assets/voice/o76.mp3",
+      "bytes": 72044,
+      "sha256": "1c3793046c62f66964566bd6ef8f4b8c1c44eabf74ab115bf392342bb280575b"
+    },
+    {
+      "path": "assets/voice/o77.mp3",
+      "bytes": 55052,
+      "sha256": "e3d0295beee1b036109bd488e47be3f94198d242d34a5430a3601bfcdf57ac18"
+    }
+  ]
+}

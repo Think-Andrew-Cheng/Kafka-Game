@@ -1,0 +1,31 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+
+# Godot regenerates its import cache locally.
+.godot/
+godot/override.cfg
+godot/export_presets.cfg
+godot/export_credentials.cfg
+
+# Assets are supplied separately; see docs/ASSETS.md.
+godot/assets
+godot/assets_src
+godot/soundfonts
+godot/unreal_metahuman
+
+# Recorded media, builds, local test output, and player preferences.
+godot/video/
+godot/screenshots/
+godot/qa-output/
+godot/preferences.cfg
+build/
+dist/
+work/
+*.app/
+*.pck
+*.zip
