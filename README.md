@@ -2,6 +2,8 @@
 
 A first-person literary game based on Franz Kafka’s *In the Penal Colony*.
 
+[![Watch the gameplay showcase featuring the Officer beside the apparatus](https://i.ytimg.com/vi/EPhkdHxwLZQ/maxresdefault.jpg)](https://youtu.be/EPhkdHxwLZQ)
+
 [Watch the gameplay showcase on YouTube](https://youtu.be/EPhkdHxwLZQ)
 
 ## Current development source
