@@ -2,6 +2,8 @@
 
 A first-person literary game based on Franz Kafka’s *In the Penal Colony*.
 
+[Watch the gameplay showcase on YouTube](https://youtu.be/EPhkdHxwLZQ)
+
 ## Current development source
 
 The Godot project source is now in [`godot/`](godot/), synchronized with the local development version on **1 December 2026**. It includes the current character movement, fitted-clothing behavior, 3D repair interactions, lighting, audio, and showcase-film tools.
