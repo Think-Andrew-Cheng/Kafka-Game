@@ -8,21 +8,15 @@ A first-person literary game based on Franz Kafka’s *In the Penal Colony*.
 
 ## Playtest
 
-### December 1, 2026 development version
+**[Download Mac playtest 1.0.3](https://github.com/Think-Andrew-Cheng/Kafka-Game/releases/download/v1.0.3-mac-playtest/In-the-Penal-Colony-Mac.zip)** · [Release notes and checksum](https://github.com/Think-Andrew-Cheng/Kafka-Game/releases/tag/v1.0.3-mac-playtest)
 
-Follow the Officer to the apparatus and watch how the characters turn, walk, and settle after a step. Their fitted clothing moves with them. At the machine, you can fasten the Bed’s straps, wire the battery, work on the Designer’s gears, and adjust the Harrow’s steering.
-
-To play this version, you’ll need **Godot 4.7.2** and the matching game assets. The repository includes the source, and running it requires a separate copy of the assets. [Run the development version](godot/README.md#run) · [Asset requirements](docs/ASSETS.md) · [Playtest results](docs/VERIFICATION-2026-12-01.md)
+This standalone Mac build includes the December 1, 2026 updates to character movement and fitted clothing. Follow the Officer to the apparatus to fasten the Bed’s straps, wire the battery, work on the Designer’s gears, and adjust the Harrow’s steering.
 
 ### Play on Mac
 
-**[Download Mac playtest 1.0.2](https://github.com/Think-Andrew-Cheng/Kafka-Game/releases/download/v1.0.2-mac-playtest/In-the-Penal-Colony-Mac.zip)** · [Release notes](https://github.com/Think-Andrew-Cheng/Kafka-Game/releases/tag/v1.0.2-mac-playtest)
-
-This standalone build was released on November 17, 2026. It predates the movement and clothing updates in the December 1 source.
-
 1. Download and extract the ZIP.
 2. Open the **In the Penal Colony** folder.
-3. Open **Apparatus.app**. You do not need Godot or Unreal Engine.
+3. Open **Apparatus.app** and let the game finish loading. Startup can take several minutes after an update. The app includes everything needed to play.
 
 The download supports Apple Silicon and Intel Macs, with macOS 12 or later. This is an ongoing playtest build, ad-hoc signed and not Apple-notarized. See **READ ME FIRST.txt** inside the ZIP for first-launch instructions, controls, and requirements. Intel hardware has not been playtested.
 
@@ -35,6 +29,10 @@ The download supports Apple Silicon and Intel Macs, with macOS 12 or later. This
 - **Strap minigame:** walk around the bed with WASD / arrows; hold right mouse to look; use left mouse to handle straps.
 
 Keep the game open to preserve your current playthrough; this build does not have chapter saves. Use Low quality in Settings if performance is uneven.
+
+## Development
+
+To run the December 1 source in Godot 4.7.2, you’ll need the matching game assets. [Development setup](godot/README.md#run) · [Asset requirements](docs/ASSETS.md) · [Source verification](docs/VERIFICATION-2026-12-01.md)
 
 ## Feedback and credits
 
