@@ -6,17 +6,19 @@ A first-person literary game based on Franz Kafka’s *In the Penal Colony*.
 
 [Watch the gameplay showcase on YouTube](https://youtu.be/EPhkdHxwLZQ)
 
-## Current development source
+## Playtest
 
-The Godot project source is now in [`godot/`](godot/), synchronized with the local development version on **1 December 2026**. It includes the current character movement, fitted-clothing behavior, 3D repair interactions, lighting, audio, and showcase-film tools.
+### December 1, 2026 development version
 
-The downloadable Mac playtest below is still **1.0.2 (17 November 2026)**. Updating the source does not update that packaged app.
+Follow the Officer to the apparatus and watch how the characters turn, walk, and settle after a step. Their fitted clothing moves with them. At the machine, you can fasten the Bed’s straps, wire the battery, work on the Designer’s gears, and adjust the Harrow’s steering.
 
-See [development setup](godot/README.md), [asset requirements](docs/ASSETS.md), and [verification results](docs/VERIFICATION-2026-12-01.md). The source checkout requires separately supplied game assets; it is not a standalone game download.
+To play this version, you’ll need **Godot 4.7.2** and the matching game assets. The repository includes the source, and running it requires a separate copy of the assets. [Run the development version](godot/README.md#run) · [Asset requirements](docs/ASSETS.md) · [Playtest results](docs/VERIFICATION-2026-12-01.md)
 
-## Play on Mac
+### Play on Mac
 
-**[Download the Mac game](https://github.com/Think-Andrew-Cheng/Kafka-Game/releases/download/v1.0.2-mac-playtest/In-the-Penal-Colony-Mac.zip)** · [Release notes](https://github.com/Think-Andrew-Cheng/Kafka-Game/releases/tag/v1.0.2-mac-playtest)
+**[Download Mac playtest 1.0.2](https://github.com/Think-Andrew-Cheng/Kafka-Game/releases/download/v1.0.2-mac-playtest/In-the-Penal-Colony-Mac.zip)** · [Release notes](https://github.com/Think-Andrew-Cheng/Kafka-Game/releases/tag/v1.0.2-mac-playtest)
+
+This standalone build was released on November 17, 2026. It predates the movement and clothing updates in the December 1 source.
 
 1. Download and extract the ZIP.
 2. Open the **In the Penal Colony** folder.
